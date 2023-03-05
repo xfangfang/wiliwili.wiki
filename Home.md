@@ -65,8 +65,12 @@ fbo-format=rgba8
 opengl-pbo=yes
 ```
 
-## 自定义着色器 （预计 0.7.0 上线，当前可于测试版下载试用）
+## 自定义着色器
+> 预计 0.7.0 上线，当前可于测试版下载试用
+
   观看低分辨率视频（尤其是老动画片）时，可以使用自定义着色器来提升画面观感。  
+
+  一个简单的示例文件：[wiliwili_shader_demo1.zip](https://github.com/xfangfang/wiliwili/releases/download/v0.1.0/wiliwili_shader_demo1.zip)
   1. 将你需要的着色器文件放入配置目录下的 `shaders` 文件夹（默认不存在需要自己创建）
   2. 在配置目录下新建一个名为 `pack.json` 的文本文件，在其中写入：
 ```
