@@ -1,1 +1,109 @@
-Welcome to the wiliwili wiki!
+# 欢迎来到 wiliwli 的 Wiki
+这篇文档包含了关于 wiliwili 一切你需要了解的信息
+
+
+> ⚠️ 注意：此文档正在编辑中，所有内容不一定与当前的正式版（0.6.0）一致，预计在下一个正式版 0.7.0 发布前完结。  
+> 如果文档中提及的某些功能无法在 0.6.0 版本上使用，可以尝试下载[测试版](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml)。
+
+本文档包含：
+
+- 下载安装
+- 使用指南
+- 合理配置
+- 开发指南
+
+# 1. 下载安装
+ - Steam Deck  
+   请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
+ - 树莓派  
+   请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
+ - 从包管理器安装  
+   请参考：[#92](https://github.com/xfangfang/wiliwili/discussions/92)  
+ - 其他（Windows / macOS / Linux / Nintendo Switch）  
+   参考[项目首页](https://github.com/xfangfang/wiliwili)说明下载安装即可  
+
+# 2. 使用指南
+
+PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
+
+更多说明可以在应用内找到，入口在：设置 - 实用工具 - 使用教程
+
+如果使用过程中遇到问题，如：黑屏、无法访问网络等，请查阅：[#反馈问题前要做的事](https://github.com/xfangfang/wiliwili#反馈问题前要做的事)  
+
+# 3. 合理配置
+本节包含：
+ - 自定义手柄支持
+ - 自定义字体
+ - 自定义按键图标
+ - 自定义播放器配置
+ - 自定义着色器
+ - 自定义硬解
+
+在自定义诸多内容前，你需要知道如何打开应用的配置目录，入口在：设置 - 实用工具 - 打开配置目录  
+你也可以直接打开配置目录：[#39](https://github.com/xfangfang/wiliwili/discussions/39)
+
+## 自定义手柄支持
+
+一些玩家使用了目前未被收录的手柄，可能会出现软件无法正确识别按键键位的问题，解决方法是下载或自定义 gamecontrollerdb.txt 放置在配置目录。  
+关于这个文件如何生成与如何修改，请参考：[SDL_GameControllerDB](https://github.com/gabomdq/SDL_GameControllerDB/)  
+相关讨论：[#54](https://github.com/xfangfang/wiliwili/issues/54)  
+
+## 自定义字体
+请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
+
+## 自定义按键图标
+请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
+
+## 自定义播放器配置
+  在配置目录新建 mpv.conf，其中写入 mpv 配置即可，配置内容可前往 [https://mpv.io](https://mpv.io) 查阅。  
+  有一些配置指令会和应用内设置冲突导致无法使用，遇到这种情况请发布一个issue讨论。  
+  
+  例如：针对 switch 用户 为了提升播放性能可以配置如下内容：
+```
+# 可能会和部分自定义着色器冲突
+fbo-format=rgba8
+opengl-pbo=yes
+```
+
+## 自定义着色器 （预计 0.7.0 上线，当前可于测试版下载试用）
+  观看低分辨率视频（尤其是老动画片）时，可以使用自定义着色器来提升画面观感。  
+  1. 将你需要的着色器文件放入配置目录下的 `shaders` 文件夹（默认不存在需要自己创建）
+  2. 在配置目录下新建一个名为 `pack.json` 的文本文件，在其中写入：
+```
+{
+  "profiles": [
+    {
+      "name": "SSimSuperRes (这里写自定义的配置名称)",
+      "shaders": [
+        "SSimSuperRes.glsl （这里写入 shaders 目录下的文件名，可以同时指定多个）",
+        "Another.glsl"
+      ]
+    }
+  ]
+}
+```
+  3. 重启应用，在视频播放页点击播放器右上角小齿轮，在弹出的设置页面选择你自定义的配置即可
+
+## 自定义硬解
+
+在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
+在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
+请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
+
+# 4. 开发指南
+- Linux
+- macOS
+- Windows
+- Nintendo Switch
+- 树莓派及其他 OpenGL2.1设备
+- 其他非 OpenGL 设备移植
+
+常规开发指南，请参考：[#开发](https://github.com/xfangfang/wiliwili#开发)
+
+Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discussions/89)
+
+树莓派，请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)
+
+其他非 OpenGL 设备，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
+
+
