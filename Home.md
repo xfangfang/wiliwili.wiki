@@ -2,8 +2,8 @@
 这篇文档包含了关于 wiliwili 一切你需要了解的信息
 
 
-> ⚠️ 注意：此文档正在编辑中，所有内容不一定与当前的正式版（0.6.0）一致，预计在下一个正式版 0.7.0 发布前完结。  
-> 如果文档中提及的某些功能无法在 0.6.0 版本上使用，可以尝试下载[测试版](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml)。
+> ⚠️ 注意：此文档正在编辑中，部分内容不一定与当前的正式版一致。  
+> 如果文档中标注出某些功能无法在正式版本上使用，可以下载[测试版](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml)。
 
 本文档包含：
 
@@ -14,13 +14,18 @@
 
 # 1. 下载安装
  - Steam Deck  
+   >  ⚠️ SteamDeck 是 x86 架构的处理器，不要下载 ARM 架构的安装包  
+
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
  - 树莓派  
    请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
  - 从包管理器安装  
    请参考：[#92](https://github.com/xfangfang/wiliwili/discussions/92)  
  - 其他（Windows / macOS / Linux / Nintendo Switch）  
-   参考[项目首页](https://github.com/xfangfang/wiliwili)说明下载安装即可  
+   参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载安装即可  
+ - 测试版  
+   可以从 [Github-Actions](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml) 下载自动构建的测试版客户端  
+   如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)
 
 # 2. 使用指南
 
@@ -107,7 +112,7 @@ opengl-pbo=yes
 
 Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discussions/89)
 
-树莓派，请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)
+树莓派及其他 OpenGL2.1 设备，请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)
 
 其他非 OpenGL 设备，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
 
