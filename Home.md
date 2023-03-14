@@ -14,7 +14,7 @@
 
 # 1. 下载安装
  - Steam Deck  
-   >  ⚠️ SteamDeck 是 x86 架构的处理器，不要下载 ARM 架构的安装包  
+   >  ⚠️ SteamDeck 的处理器是 x86 架构的，不要下载 ARM 架构的安装包  
 
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
  - 树莓派  
