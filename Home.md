@@ -61,6 +61,7 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
  - 自定义播放器配置
  - 自定义着色器
  - 自定义硬解
+ - 自定义视频源格式
 
 在自定义诸多内容前，你需要知道如何打开应用的配置目录，入口在：设置 - 实用工具 - 打开配置目录  
 你也可以直接打开配置目录：[#39](https://github.com/xfangfang/wiliwili/discussions/39)
@@ -78,6 +79,8 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
 请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
 
 ## 自定义播放器配置
+> 预计 0.7.0 上线，当前可于测试版下载试用
+
   在配置目录新建 mpv.conf，其中写入 mpv 配置即可，配置内容可前往 [https://mpv.io](https://mpv.io) 查阅。  
   有一些配置指令会和应用内设置冲突导致无法使用，遇到这种情况请发布一个issue讨论。  
   
@@ -115,11 +118,22 @@ opengl-pbo=yes
   3. 重启应用，在视频播放页点击播放器右上角小齿轮，在弹出的设置页面选择你自定义的配置即可
 
 ## 自定义硬解
+> 预计 0.7.0 上线，当前可于测试版下载试用
+
 > Nintendo Switch 暂不支持硬解
 
 在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
 在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
 请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
+
+## 自定义视频源格式
+
+在应用内设置，选择视频格式，可以在 Dash 与 FLV 中切换。
+默认 Dash(AVC) 对应的值为 1744; FLV 对应的值为 0;
+
+你可以去配置文件中手动修改配置项 `video_format` 的值，比如切换到优先 AV1 视频源：3792
+
+关于B站视频源的取值定义，可以参考: [#qn视频清晰度标识](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#qn视频清晰度标识)
 
 # 4. 开发指南
 - Linux
