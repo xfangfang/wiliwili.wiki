@@ -130,10 +130,12 @@ opengl-pbo=yes
 
 ## 自定义视频源格式
 
-在应用内设置，选择视频格式，可以在 Dash 与 FLV 中切换。
-默认 Dash(AVC) 对应的值为 1744; FLV 对应的值为 0;
+> 如果应用正常使用无问题，那么无需修改此值
 
-你可以去配置文件中手动修改配置项 `video_format` 的值，比如切换到优先 AV1 视频源：3792
+在应用内设置，选择视频格式，可以在 Dash 与 FLV 中切换。默认 Dash(HEVC/AVC) 对应的值为 1744; FLV 对应的值为 0;
+
+你可以去配置文件中手动修改配置项 `video_format` 的值，比如切换到 Dash(HEVC/AVC/AV1) 视频源：4048
+
 
 关于B站视频源的取值定义，可以参考: [#qn视频清晰度标识](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#qn视频清晰度标识)
 
