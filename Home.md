@@ -143,7 +143,7 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
 目前只设置了三个选项，若B站未来支持更多编码，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频编码代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频编码代码)
 
 3. 配置项 `audio_quality`  
-开启 Dash 源后，可选音频音质（暂为支持杜比全景声和Hi-Res）  
+开启 Dash 源后，可选音频音质（暂未支持杜比全景声和Hi-Res）  
 目前只设置了三个选项，若B站未来支持更多音频音质，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频伴音音质代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频伴音音质代码)
 
 # 4. 开发指南
