@@ -128,16 +128,23 @@ opengl-pbo=yes
 在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
 请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
 
-## 自定义视频源格式
+## 自定义视频源请求内容
+> 预计 0.7.0 上线，当前可于测试版下载试用
 
-> 如果应用正常使用无问题，那么无需修改此值
+> 如果应用正常使用无问题，无需查看此节
 
-在应用内设置，选择视频格式，可以在 Dash 与 FLV 中切换。默认 Dash(HEVC/AVC) 对应的值为 1744; FLV 对应的值为 0;
+1. 配置项：`file_format`  
+前端入口： `设置/视频格式`，可以在 Dash 与 FLV 中切换。默认 Dash(AVC/HEVC/AV1) 对应的值为 4048; FLV/MP4 对应的值为 0;  
+FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备选方案。  
+若B站未来变更，在应用未更新前，可以手动去配置文件修改此值。定义见: [#qn视频清晰度标识](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#qn视频清晰度标识)
 
-你可以去配置文件中手动修改配置项 `video_format` 的值，比如切换到 Dash(HEVC/AVC/AV1) 视频源：4048
+2. 配置项 `video_codec`  
+开启 Dash 源后，可选视频编码，推荐PC端搭配硬解选择 HEVC，Switch 选择 AVC  
+目前只设置了三个选项，若B站未来支持更多编码，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频编码代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频编码代码)
 
-
-关于B站视频源的取值定义，可以参考: [#qn视频清晰度标识](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#qn视频清晰度标识)
+3. 配置项 `audio_quality`  
+开启 Dash 源后，可选音频音质（暂为支持杜比全景声和Hi-Res）  
+目前只设置了三个选项，若B站未来支持更多音频音质，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频伴音音质代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频伴音音质代码)
 
 # 4. 开发指南
 - Linux
