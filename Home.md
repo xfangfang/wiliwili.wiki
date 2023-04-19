@@ -139,7 +139,7 @@ opengl-pbo=yes
 ## 自定义硬解
 > 预计 0.7.0 上线，当前可于测试版下载试用
 
-> Nintendo Switch 暂不支持硬解
+> Nintendo Switch 暂不支持硬解 [libnx#580](https://github.com/switchbrew/libnx/issues/580)
 
 在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
 在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
