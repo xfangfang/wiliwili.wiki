@@ -1,4 +1,4 @@
-# 欢迎来到 wiliwli 的 Wiki
+# 欢迎来到 wiliwili 的 Wiki
 这篇文档包含了关于 wiliwili 一切你需要了解的信息
 
 
@@ -144,6 +144,7 @@ opengl-pbo=yes
 在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
 在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
 请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
+Linux用户同时参考：[#105](https://github.com/xfangfang/wiliwili/issues/105)
 
 ## 自定义视频源请求内容
 > 预计 0.7.0 上线，当前可于测试版下载试用
