@@ -147,7 +147,7 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 ## switch 打开输入法报错
 一般来说是系统问题，建议重做系统。
 
-## switch 彩屏报错
+## switch 播放器彩屏报错
 在设置中关闭视频缓存。  
 这个是mpv播放器在switch上的问题，开启缓存后在播放高清视频时偶尔会出现内存/显存不足，作者暂时没有找到办法.
 
@@ -160,8 +160,19 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 其他组合（系统版本11之后）大概率也可以正常运行，但是如果出现问题请不要反馈，优先选择更新到最新的大气层和系统。
 
 ## 如何直接从switch更新软件
-推荐从 [HB APP Store](https://switchbru.com/appstore) 下载或更新
-注意：应用商店会自动下载应用到 `switch/wiliwili/wiliwili.nro` ，如果你的设备中已经存在 `switch/wiliwili.nro` 那么wiliwili的桌面图标会优先打开后者。
+推荐下载 [HB APP Store](https://github.com/fortheusers/hb-appstore)，这个应用商店提供了诸多来自 [appstore](https://switchbru.com/appstore) 的自制软件，用户可以直接使用它来直接下载或更新。
+
+注意：应用商店会自动下载应用到 `switch/wiliwili/wiliwili.nro` ，但是如果你的设备中已经存在 `switch/wiliwili.nro` 那么wiliwili的桌面图标会优先打开后者。
+
+## 我的switch会因为使用wiliwili而被ban吗
+首先每台破解设备都有被ban的风险，使用这个软件需要自负风险。  
+1. 大气层支持配置屏蔽序列号和内置host屏蔽任天堂服务器，如果你所使用的系统正确配置了这两项内容，那么被ban的可能很小
+2. 桌面图标会虚拟一个游戏id，可能会被当成盗版游戏看待，如果没有配置上一条，可能会被ban
+3. 如果没有安装桌面图标，那么因为wiliwili而被ban的风险几乎为0。（这也是大家常说的ban盗版不ban破解）
+4. 盗版游戏（桌面图标） + 没有正确配置大气层 = 100%被ban
+
+## 我的switch被ban了，可以使用wiliwili吗？
+可以，ban机不能访问任天堂的网络服务，但还可以正常使用互联网。
 
 ## 打开应用显示 Network Error
 - 检查系统时间，错误的系统时间（包括日期）会导致应用无法正常联网
