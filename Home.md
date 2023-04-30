@@ -2,7 +2,7 @@
 这篇文档包含了关于 wiliwili 一切你需要了解的信息
 
 
-> ⚠️ 注意：此文档正在编辑中，部分内容不一定与当前的正式版一致。  
+> ⚠️ 注意：此文档时时更新中，部分内容不一定与当前的正式版一致。  
 > 如果文档中标注出某些功能无法在正式版本上使用，可以下载测试版，详细说明见下方第一节——#下载安装。
 
 本文档包含：
@@ -11,16 +11,17 @@
 - 使用指南
 - 合理配置
 - 开发指南
+- 常见问题
 
 # 1. 下载安装
+ - Windows / macOS / Linux / Nintendo Switch  
+   参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载安装即可 
  - Steam Deck  
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
  - 树莓派  
    请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
  - 从包管理器安装  
-   请参考：[#92](https://github.com/xfangfang/wiliwili/discussions/92)  
- - 其他（Windows / macOS / Linux / Nintendo Switch）  
-   参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载安装即可  
+   请参考：[#92](https://github.com/xfangfang/wiliwili/discussions/92)   
  - 测试版  
    可以从 [Github-Actions](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml) 下载自动构建的测试版客户端  
    如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)
@@ -31,7 +32,7 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
 
 更多说明可以在应用内找到，入口在：设置 - 实用工具 - 使用教程
 
-如果使用过程中遇到问题，如：黑屏、无法访问网络等，请查阅：[#反馈问题前要做的事](https://github.com/xfangfang/wiliwili#反馈问题前要做的事)  
+如果使用过程中遇到问题，如：黑屏、无法访问网络等，请查阅本文第五节。 
 
 # 3. 合理配置
 本节包含：
@@ -68,12 +69,10 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
 
 ## 自定义播放器配置
-> 预计 0.7.0 上线，当前可于测试版下载试用
-
   在配置目录新建 mpv.conf，其中写入 mpv 配置即可，配置内容可前往 [https://mpv.io](https://mpv.io) 查阅。  
   有一些配置指令会和应用内设置冲突导致无法使用，遇到这种情况请发布一个issue讨论。  
   
-  例如：针对 switch 用户 为了提升播放性能可以配置如下内容：
+  例如：针对 switch 用户 为了提升播放性能或许可以配置如下内容：
 ```
 # 可能会和部分自定义着色器冲突
 fbo-format=rgba8
@@ -81,8 +80,6 @@ opengl-pbo=yes
 ```
 
 ## 自定义着色器
-> 预计 0.7.0 上线，当前可于测试版下载试用
-
   观看低分辨率视频（尤其是老动画片）时，可以使用自定义着色器来提升画面观感。  
 
   这是作者正在使用的 shader 配置（按照压缩包内说明使用即可）：[wiliwili_shader.zip](https://github.com/xfangfang/wiliwili/releases/download/v0.1.0/wiliwili_shader.zip)
@@ -107,8 +104,6 @@ opengl-pbo=yes
   3. 重启应用，在视频播放页点击播放器右上角小齿轮，在弹出的设置页面选择你自定义的配置即可
 
 ## 自定义硬解
-> 预计 0.7.0 上线，当前可于测试版下载试用
-
 > Nintendo Switch 暂不支持硬解 [libnx#580](https://github.com/switchbrew/libnx/issues/580)
 
 在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
@@ -117,8 +112,6 @@ opengl-pbo=yes
 Linux用户同时参考：[#105](https://github.com/xfangfang/wiliwili/issues/105)
 
 ## 自定义视频源请求内容
-> 预计 0.7.0 上线，当前可于测试版下载试用
-
 > 如果应用正常使用无问题，无需查看此节
 
 1. 配置项：`file_format`  
@@ -150,4 +143,41 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 
 其他非 OpenGL 设备，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
 
+# 5. 常见问题
+
+## switch 启动黑屏
+删除内存卡目录 config/wiliwili 重新进入。
+
+## switch 打开输入法报错
+一般来说是系统问题，建议重做系统。
+
+## switch 彩屏报错
+在设置中关闭视频缓存。  
+这个是mpv播放器在switch上的问题，开启缓存后在播放高清视频时偶尔会出现内存/显存不足，作者暂时没有找到办法.
+
+## switch 用什么内存卡有区别吗
+推荐 FAT32 内存卡，因为更稳定。  
+exFAT 也可以正常使用，但是因为系统原因，可能会出现随机的小问题，严重者会导致卡内文件随机消失，所以为了自己的存档安全，还是赶紧换到FAT32。
+
+## switch 支持什么系统版本
+作者只会针对最新的系统固件 + 最新的大气层来测试。  
+其他组合（系统版本11之后）大概率也可以正常运行，但是如果出现问题请不要反馈，优先选择更新到最新的大气层和系统。
+
+## 打开应用显示 Network Error
+- 检查系统时间，错误的系统时间（包括日期）会导致应用无法正常联网
+- swtich 用户需要检查 DNS 和 IP 设置，保持默认设置，不要使用90 DNS等专为屏蔽设计的DNS服务器
+
+## 无法播放视频
+- 检查自己的DNS，有些DNS服务器无法解析B站视频链接
+- 海外用户可能存在部分问题，因为作者测试不到各种情况，所以推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
+
+## API错误
+有可能是网络不好导致的，也可能是B站API变更导致的，可以到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
+
+## 无法点赞
+使用最新版本扫码重新登录客户端。  
+0.6.0 及之前的版本采用的登录方式在点赞时会被判定为没有权限，新版本使用了新的登录方式（新的方式可以在手机中查看到登录设备）
+
+## 如何反馈问题
+推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
 
