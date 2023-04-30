@@ -163,6 +163,10 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 作者只会针对最新的系统固件 + 最新的大气层来测试。  
 其他组合（系统版本11之后）大概率也可以正常运行，但是如果出现问题请不要反馈，优先选择更新到最新的大气层和系统。
 
+## 如何直接从switch更新软件
+推荐从 [HB APP Store](https://switchbru.com/appstore) 下载或更新
+注意：应用商店会自动下载应用到 `switch/wiliwili/wiliwili.nro` ，如果你的设备中已经存在 `switch/wiliwili.nro` 那么wiliwili的桌面图标会优先打开后者。
+
 ## 打开应用显示 Network Error
 - 检查系统时间，错误的系统时间（包括日期）会导致应用无法正常联网
 - swtich 用户需要检查 DNS 和 IP 设置，保持默认设置，不要使用90 DNS等专为屏蔽设计的DNS服务器
