@@ -38,8 +38,7 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
 本节包含：
  - 自定义界面布局
  - 自定义手柄支持
- - 自定义字体
- - 自定义按键图标
+ - 自定义字体/按键图标
  - 自定义播放器配置
  - 自定义着色器
  - 自定义硬解
@@ -62,10 +61,7 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 关于这个文件如何生成与如何修改，请参考：[SDL_GameControllerDB](https://github.com/gabomdq/SDL_GameControllerDB/)  
 相关讨论：[#54](https://github.com/xfangfang/wiliwili/issues/54)  
 
-## 自定义字体
-请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
-
-## 自定义按键图标
+## 自定义字体/按键图标
 请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
 
 ## 自定义播放器配置
