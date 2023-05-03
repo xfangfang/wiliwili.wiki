@@ -39,6 +39,7 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
  - 自定义界面布局
  - 自定义手柄支持
  - 自定义字体/按键图标
+ - 自定义PC端快捷键
  - 自定义播放器配置
  - 自定义着色器
  - 自定义硬解
@@ -62,7 +63,13 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 相关讨论：[#54](https://github.com/xfangfang/wiliwili/issues/54)  
 
 ## 自定义字体/按键图标
+字体即为应用内使用的字体，设置自定义字体后会优先调用自定义字体包含的字形。  
+按键图标是当开启底部提示栏时（默认开启），快捷键对应的图标，应用（非switch客户端）内置了 xbox、ps 和 键盘 三种自定义图标包，如果你不是很喜欢，也可以仿照这些图标自己绘制。  
 请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
+
+## 自定义PC端快捷键
+目前软件内并不支持自定义快捷键，未来也没有计划做这样的支持，不过你可以通过微调代码来快速完成（何尝不是一种自定义）
+请参考：https://github.com/xfangfang/wiliwili/issues/119
 
 ## 自定义播放器配置
   在配置目录新建 mpv.conf，其中写入 mpv 配置即可，配置内容可前往 [https://mpv.io](https://mpv.io) 查阅。  
