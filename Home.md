@@ -156,6 +156,7 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 
 ## switch 启动黑屏
 删除内存卡目录 config/wiliwili 重新进入。
+据我猜测，或许和exFat格式的系统固件有关，可以尝试重刷不带exFAT驱动的固件
 
 ## switch 打开输入法报错
 一般来说是系统问题，建议重做系统。
