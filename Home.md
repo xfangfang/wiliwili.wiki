@@ -26,6 +26,11 @@
    可以从 [Github-Actions](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml) 下载自动构建的测试版客户端  
    如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)
 
+   测试版相较于 v1.0.1 更新内容
+     - [优化] switch 支持多手柄连接、支持单个手柄插在主机上使用
+     - 修复 某些情况下评论组件高度不正确 （六行文字 + 3张以上照片）
+     - 优化 过长的文字在裁剪时更加精确（一般是视频标题、分集标题）
+
 # 2. 使用指南
 
 PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
