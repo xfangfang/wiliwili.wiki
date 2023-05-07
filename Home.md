@@ -166,6 +166,7 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 
 ## switch 打开输入法报错
 一般来说是系统问题，建议重做系统。
+有用户反馈：安装系统固件时选择只有 FAT32 驱动的安装方式后问题消失。
 
 ## switch 播放器彩屏报错
 在设置中关闭视频缓存。  
