@@ -155,14 +155,14 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 # 5. 常见问题
 
 ## switch 相册打开 wiliwili 大气层报错 2168-****
-建议使用FAT32重做系统，或重新拷贝 wiliwili.nro 。  
+建议使用FAT32内存卡重做系统，或重新拷贝 wiliwili.nro 。  
 2168 报错应该是cpu执行到了错误的指令导致的，说明当前执行的文件并不是可用的可执行文件。  
 一般来说exFAT内存卡可能会遇到这个问题，因为switch系统本身对exFAT支持不佳，所以会存在随机的文件损坏。  
 另，有用户反馈使用安卓手机解压复制到自己的内存卡中时出现过类似的问题，遇到相似的问题的朋友，可以使用PC重传试一试。  
 
 ## switch 启动黑屏
-删除内存卡目录 config/wiliwili 重新进入。
-据我猜测，或许和exFat格式的系统固件有关，可以尝试重刷不带exFAT驱动的固件
+删除内存卡目录 config/wiliwili 重新进入。  
+据我猜测，或许和exFat格式的系统固件有关，可以尝试重刷不带exFAT驱动的固件（这需要你的内存卡格式化为FAT32格式）
 
 ## switch 打开输入法报错
 一般来说是系统问题，建议重做系统。  
