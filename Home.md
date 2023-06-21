@@ -162,6 +162,15 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
 - 树莓派及其他 OpenGL2.1设备
 - 其他非 OpenGL 设备移植
 
+特别需要注意的是，你需要按照 README 所说递归地拉取项目，否则在 library 目录下的第三方依赖均为空目录无法构建。若拉取项目是没有按照 README 所说方式拉取，可以运行：
+
+```shell
+git submodule init && git submodule update --recursive
+pushd library/borealis/library/lib/extern/
+git submodule init && git submodule update --recursive
+popd
+```
+
 常规开发指南，请参考：[#开发](https://github.com/xfangfang/wiliwili#开发)
 
 Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discussions/89)
