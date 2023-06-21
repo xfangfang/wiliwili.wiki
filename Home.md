@@ -170,6 +170,8 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 
 其他非 OpenGL 设备，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
 
+macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/discussions/151)
+
 # 5. 常见问题
 
 ## switch 相册打开 wiliwili 大气层报错 2168-****
