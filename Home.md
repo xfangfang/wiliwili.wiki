@@ -27,11 +27,14 @@
    如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)
 
    测试版相较于 v1.0.1 更新内容
+     - [修复] switch 修复最新DevkitA64环境编译错误
+     - [修复] switch 修复开启缓存后高清视频可能出现花屏闪退的问题
      - [优化] switch 支持多手柄连接、支持单个手柄插在主机上使用
      - 修复 某些情况下评论组件高度不正确 （六行文字 + 3张以上照片）
      - 修复 某些情况下SVG图片可能会显示成白色方块
+     - 修复 动态页偶尔出现的无法加载的问题
      - 优化 过长的文字在裁剪时更加精确（一般是视频标题、分集标题）
-     - 优化 软件闲置时降低刷新率（见第三节自定义帧数限制）
+     - 优化 软件闲置时降低刷新率，默认关闭（见第三节自定义帧数限制）
      - 调整 未登录用户限制播放清晰度到 360P （跟随官方设定）
      - 新增 直播弹幕
      - 新增 向外部设备进行 DLNA 投屏
@@ -142,7 +145,7 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
 目前只设置了三个选项，若B站未来支持更多音频音质，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频伴音音质代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频伴音音质代码)
 
 ## 自定义帧数限制
-> 测试版功能
+> 测试版功能，默认关闭
 
 三个可以写入配置文件的自定义选项：
 1. `limited_fps`  
@@ -150,7 +153,7 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
   设置为大于 0 的值，会在显示器刷新率的基础上限制最大刷新帧数到 `limited_fps`。  
 2. `deactivated_time` 与 `deactivated_fps`  
   在应用无操作 `deactivated_time` 毫秒后，限制最大刷新帧数到 `deactivated_fps`  
-  `deactivated_time` 默认值 3000 单位 ms  
+  `deactivated_time` 设置为 0 关闭这个功能（默认值），单位 ms  
   `deactivated_fps` 默认值 5 单位 fps  
 
 
