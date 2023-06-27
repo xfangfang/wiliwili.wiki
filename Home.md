@@ -24,7 +24,8 @@
    请参考：[#92](https://github.com/xfangfang/wiliwili/discussions/92)   
  - 测试版  
    可以从 [Github-Actions](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml) 下载自动构建的测试版客户端  
-   如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)
+   如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)  
+   也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
    测试版相较于 v1.0.1 更新内容
      - [修复] switch 修复最新DevkitA64环境编译错误
