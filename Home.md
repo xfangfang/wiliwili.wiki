@@ -50,6 +50,7 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
  - 自定义硬解
  - 自定义视频源格式
  - 自定义帧数限制
+ - 自定义DLNA接收端名称/端口号/ip
 
 在自定义诸多内容前，你需要知道如何打开应用的配置目录，入口在：设置 - 实用工具 - 打开配置目录  
 你也可以直接打开配置目录：[#39](https://github.com/xfangfang/wiliwili/discussions/39)
@@ -147,6 +148,32 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
   在应用无操作 `deactivated_time` 毫秒后，限制最大刷新帧数到 `deactivated_fps`  
   `deactivated_time` 设置为 0 关闭这个功能（默认值），单位 ms  
   `deactivated_fps` 默认值 5 单位 fps  
+
+## 自定义DLNA接收端名称/端口号/ip
+
+入口：设置-> 实用工具 -> 其他 -> DLNA 投屏
+
+添加了三个配置项用于自定义配置(Linux下或者多网卡下，可能需要手动指定 dlna_ip)：
+```
+dlna_ip: "192.168.1.100"
+dlna_port: 9958
+dlna_name: "wiliwili"
+```
+
+应用会开启: 0.0.0.0:${dlna_port} 的 http 服务（SOAP），和 0.0.0.0:1900 的 udp 服务（SSDP）
+
+目前支持：
+播放暂停、进度同步、控制声音
+
+还需改进的问题：
+- [ ] SOAP端口冲突时自动调整 （目前简单写了个提示，先这么用吧）
+- [x] SSDP服务支持端口复用 （全平台使用 SO_REUSEADDR，不一定能兼容到所有的其他软件）
+- [ ] SSDP服务支持多网卡 （目前使用默认网卡，先这么用吧）
+- [x] SSDP定时发布服务 (腾讯视频依赖)
+- [ ] 支持事件订阅 （网易云 / qq音乐依赖，考虑到应该没人投这俩，所以先忽视这个功能）
+- [x] 做好解析数据失败的 catch
+- [x] 添加更多的DLNA事件支持 （DLNA控制播放器）
+- [x] 添加播放器回调支持（播放器状态发送到DLNA）
 
 
 # 4. 开发指南
