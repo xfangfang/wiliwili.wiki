@@ -28,7 +28,8 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
    测试版相较于 v1.1.0 更新内容
-     - 暂无
+     - 修复直播页无法打开或关闭弹幕
+     - 修复播放视频偶尔弹出的API错误
 
 
 # 2. 使用指南
