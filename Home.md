@@ -96,6 +96,15 @@ fbo-format=rgba8
 opengl-pbo=yes
 ```
 
+  例如：调整视频色彩等信息，见文档：[Equalizer](https://mpv.io/manual/stable/#options-dvd-angle)
+```
+saturation=0
+brightness=0
+contrast=0
+gamma=0
+hue=0
+```
+
 ## 自定义着色器
   观看低分辨率视频（尤其是老动画片）时，可以使用自定义着色器来提升画面观感。  
 
