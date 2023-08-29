@@ -31,7 +31,7 @@
      - [Windows] 支持系统主题检测
      - [macOS] 修复 10.11-10.14 因为系统库版本过低产生的崩溃
      - [psv] 测试性地支持 psv
-     - [switch] 测试性地支持硬解 [beta1下载](https://github.com/xfangfang/wiliwili/actions/runs/5985645276)
+     - [switch] 测试性地支持硬解 [开发进展](https://github.com/xfangfang/wiliwili/pull/196) [beta1下载](https://github.com/xfangfang/wiliwili/actions/runs/5985645276)
      - 修复 直播弹幕数量比实际更少的问题
      - 优化 可以直接使用导航键将焦点调整到搜索栏（目前除视频进度跳转外，所有功能都能通过方向键 + 确定 + 取消 + 功能键 来完成）
      - 优化 视频距离首次加载 110分钟后，会开始自动刷新。（如果不刷新会出现视频无法播放的问题，因为视频链接到期了）
