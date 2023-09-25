@@ -31,7 +31,7 @@
      - [Windows] 支持系统主题检测
      - [macOS] 修复 10.11-10.14 因为系统库版本过低产生的崩溃
      - [psv] 测试性地支持 psv
-     - [switch] 测试性地支持硬解 [开发进展](https://github.com/xfangfang/wiliwili/pull/196) · [beta1下载](https://github.com/xfangfang/wiliwili/actions/runs/5985645276)
+     - [switch] 测试性地支持硬解 [开发进展](https://github.com/xfangfang/wiliwili/pull/196) · [beta下载](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml?query=branch%3Adeko3d)
      - 修复 直播弹幕数量比实际更少的问题
      - 优化 可以直接使用导航键将焦点调整到搜索栏（目前除视频进度跳转外，所有功能都能通过方向键 + 确定 + 取消 + 功能键 来完成）
      - 优化 视频距离首次加载 110分钟后，会开始自动刷新。（如果不刷新会出现视频无法播放的问题，因为视频链接到期了）
@@ -132,7 +132,9 @@ hue=0
   3. 重启应用，在视频播放页点击播放器右上角小齿轮，在弹出的设置页面选择你自定义的配置即可
 
 ## 自定义硬解
-> Nintendo Switch 暂不支持硬解 [libnx#580](https://github.com/switchbrew/libnx/issues/580)
+> Nintendo Switch 硬解支持，目前在[deko3d分支测试版](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml?query=branch%3Adeko3d)可下载。  
+> deko3d 版可播放 4k 60帧视频，性能更佳不过暂时还不稳定。  
+> 推荐下载不带后缀的版本( OpenGL 版)，多了一次CPU拷贝，无法流畅播放4k，不过可以流畅播放 1080p 60帧，硬解的同时保持了稳定性。
 
 在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
 在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
@@ -159,7 +161,7 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
 > 不稳定功能，默认关闭
 
 三个可以写入配置文件的自定义选项：
-1. `limited_fps`  
+1. `limited_fps`（无需手动修改，可以在设置菜单中修改）  
   设置为 0 时，最大刷新帧数受显示器帧数限制。（默认）  
   设置为大于 0 的值，会在显示器刷新率的基础上限制最大刷新帧数到 `limited_fps`。  
 2. `deactivated_time` 与 `deactivated_fps`  
@@ -205,10 +207,18 @@ dlna_name: "wiliwili"
 特别需要注意的是，你需要按照 README 所说递归地拉取项目，否则在 library 目录下的第三方依赖均为空目录无法构建。若拉取项目是没有按照 README 所说方式拉取，可以运行：
 
 ```shell
-git submodule init && git submodule update --recursive
-pushd library/borealis/library/lib/extern/
-git submodule init && git submodule update --recursive
-popd
+git submodule update --init --recursive
+```
+
+在切换分支时，以切换到 `dev` 分支举例，使用：
+
+```shell
+# method 1
+git checkout dev
+git submodule update --init --recursive
+
+# method 2
+git checkout --r dev
 ```
 
 常规开发指南，请参考：[#开发](https://github.com/xfangfang/wiliwili#开发)
