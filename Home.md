@@ -236,6 +236,11 @@ macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/di
 
 # 5. 常见问题
 
+### 什么游戏主机支持安装wiliwili
+1. 目前 wiliwili 支持 psv/ps4/switch 和 xbox one 这三款游戏主机
+2. 对于 psv/ps4/switch 需要越狱你的主机，对于 xbox one 需要有开发者账号。
+3. 原则上 wiliwili 只支持最新系统版本运行，非最新系统遇到软件bug请不要反馈。
+
 ### switch 相册打开 wiliwili 大气层报错 2168-****
 建议使用FAT32内存卡重做系统，或重新拷贝 wiliwili.nro 。  
 2168 报错应该是cpu执行到了错误的指令导致的，说明当前执行的文件并不是可用的可执行文件。  
