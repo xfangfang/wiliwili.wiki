@@ -14,7 +14,7 @@
 - 常见问题
 
 # 1. 下载安装
- - Windows / macOS / Linux / Nintendo Switch  
+ - Windows / macOS / Linux / Nintendo Switch / PSV / PS4  
    参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载安装即可 
  - Steam Deck  
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
@@ -26,22 +26,6 @@
    可以从 [Github-Actions](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml) 下载自动构建的测试版客户端  
    如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)  
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
-
-   测试版相较于 v1.1.1 更新内容
-     - [Windows] 支持系统主题检测
-     - [macOS] 修复 10.11-10.14 因为系统库版本过低产生的崩溃
-     - [psv] 支持 psv
-     - [ps4] 支持ps4/ps4 pro
-     - [switch] 支持硬解
-     - 修复 直播弹幕数量比实际更少的问题(过了一段时间B站又更新了，弹幕数量又少了)
-     - 优化 可以直接使用导航键将焦点调整到搜索栏（目前除视频进度跳转外，所有功能都能通过方向键 + 确定 + 取消 + 功能键 来完成）
-     - 优化 视频距离首次加载 110分钟后，会开始自动刷新。（如果不刷新会出现视频无法播放的问题，因为视频链接到期了）
-     - 优化 在部分系统上提升播放器性能
-     - 新增 支持自定义布局 [详细说明](https://github.com/xfangfang/wiliwili_theme)
-     - 新增 设置内可快速调整UI大小（适配不同屏幕尺寸）
-     - 开发者：支持更低的 mpv 版本, 0.30.0及以上获得完全体验。
-     - 其他微不足道但是会影响到使用体验的细节调整
-
 
 # 2. 使用指南
 
