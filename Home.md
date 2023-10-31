@@ -280,6 +280,11 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 使用最新版本扫码重新登录客户端。  
 0.6.0 及之前的版本采用的登录方式在点赞时会被判定为没有权限，新版本使用了新的登录方式（新的方式可以在手机中查看到登录设备）
 
+### 无法向 wiliwili 内置的 DLNA 投屏接受端投屏
+DLNA投屏能否正常使用主要和网络环境相关，在普通局域网内经测试绝大部分国内软件都能正常播放使用，如果您用的客户端无法正确搜索到 wiliwili，欢迎反馈。  
+额外的，如果你正在使用 `盗版视频app` 向 wiliwili 投屏，可能出现能投但是不能播，对于这种情况 wiliwili 不给予处理。  
+如果在 PS4 上使用 wiliwili，可能会遇到部分客户端 （迅雷、wiliwili 本身的DLNA投射）无法搜索到 PS4 的情况，这是由于这些客户端的 DLNA 协议实现不完全导致的。[详情](https://github.com/Cpasjuste/pplay/issues/79#issuecomment-1782916011)
+
 ### 如何反馈问题
 推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
 
