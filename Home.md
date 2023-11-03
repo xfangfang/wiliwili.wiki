@@ -264,17 +264,17 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 作者只会针对最新的系统固件 + 最新的大气层来测试。  
 其他组合（系统版本11之后）大概率也可以正常运行，但是如果出现问题请不要反馈，优先选择更新到最新的大气层和系统。
 
-### 如何直接游戏主机更新软件
+### 如何直接从游戏主机更新软件
 ##### switch
-推荐下载 [HB APP Store](https://github.com/fortheusers/hb-appstore) 自制应用商店，或网页访问 [appstore/wiliwili](https://apps.fortheusers.org/switch/wiliwili)。
+推荐下载 [HB APP Store](https://github.com/fortheusers/hb-appstore) 自制应用商店： [appstore/wiliwili](https://apps.fortheusers.org/switch/wiliwili)。
 
 注意：应用商店会自动下载应用到 `switch/wiliwili/wiliwili.nro` ，但是如果你的设备中已经存在 `switch/wiliwili.nro` 那么wiliwili的桌面图标会优先打开后者。
 
 ##### ps4
-推荐下载 [Homebrew Store](https://pkg-zone.com/install) 自制应用商店，或网页访问：[pkg-zone/wiliwili](https://pkg-zone.com/details/WILI00000)
+推荐下载 [Homebrew Store](https://pkg-zone.com/install) 自制应用商店：[pkg-zone/wiliwili](https://pkg-zone.com/details/WILI00000)
 
 ##### psv
-按顺序推荐下载 [VitaDB Downloader](https://vitadb.rinnegatamante.it/#/info/877) 或 [EasyVPK](https://vitadb.rinnegatamante.it/#/info/558) [Better Homebrew Browser](https://vitadb.rinnegatamante.it/#/info/734) 或 [Vita HomeBrew Browser](https://vitadb.rinnegatamante.it/#/info/205) 等自制应用商店，或网页访问：[vitadb/wiliwili](https://vitadb.rinnegatamante.it/#/info/1164)
+按顺序推荐下载 [VitaDB Downloader](https://vitadb.rinnegatamante.it/#/info/877) 或 [EasyVPK](https://vitadb.rinnegatamante.it/#/info/558) [Better Homebrew Browser](https://vitadb.rinnegatamante.it/#/info/734) 或 [Vita HomeBrew Browser](https://vitadb.rinnegatamante.it/#/info/205) 等自制应用商店：[vitadb/wiliwili](https://vitadb.rinnegatamante.it/#/info/1164)
 
 
 ### 我的switch会因为使用wiliwili而被ban吗
