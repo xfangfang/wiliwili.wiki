@@ -29,11 +29,18 @@
 
 # 2. 使用指南
 
-PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
-
 更多说明可以在应用内找到，入口在：设置 - 实用工具 - 使用教程
 
 如果使用过程中遇到问题，如：黑屏、无法访问网络等，请查阅本文第五节。 
+
+## 快捷键
+ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
+
+## 硬解
+  除PS4外，其他平台均支持硬解（PC平台默认关闭），在视频页面全屏按 手柄左侧功能键（PC上为F1）可以查看详细信息，如果显示有 `Hardware Decode: no` 则说明未开启硬解。
+
+  Windows下，AMD显卡可能存在兼容性问题，在开启av1硬解时可能出现视频无法加载，或硬解开启失败的问题。
+
 
 # 3. 合理配置
 本节包含：
