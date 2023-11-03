@@ -42,7 +42,7 @@
 ## 硬解
   除PS4外，其他平台均支持硬解（PC平台默认关闭），在视频页面全屏按 手柄左侧功能键（PC上为F1）可以查看详细信息，如果显示有 `Hardware Decode: no` 则说明未开启硬解。
 
-  Windows下，AMD显卡可能存在兼容性问题，在开启av1硬解时可能出现视频无法加载，或硬解开启失败的问题。
+  Windows下，如果硬解开启出现问题，可以尝试将项目下的 libmpv-2.dll 替换为[官方最新版](https://sourceforge.net/projects/mpv-player-windows/files/libmpv/)。
 
 
 # 3. 合理配置
