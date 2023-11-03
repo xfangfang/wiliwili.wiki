@@ -44,6 +44,7 @@
 
   Windows下，如果硬解开启出现问题，可以尝试将项目下的 libmpv-2.dll 替换为[官方最新版](https://sourceforge.net/projects/mpv-player-windows/files/libmpv/)。
 
+  部分平台需要显式地指定硬解方案，才能正常开启硬解，请参考下方的自定义硬解。
 
 # 3. 合理配置
 本节包含：
