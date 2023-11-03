@@ -274,7 +274,7 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 推荐下载 [Homebrew Store](https://pkg-zone.com/install) 自制应用商店：[pkg-zone/wiliwili](https://pkg-zone.com/details/WILI00000)
 
 ##### psv
-按顺序推荐下载 [VitaDB Downloader](https://vitadb.rinnegatamante.it/#/info/877) 或 [EasyVPK](https://vitadb.rinnegatamante.it/#/info/558) [Better Homebrew Browser](https://vitadb.rinnegatamante.it/#/info/734) 或 [Vita HomeBrew Browser](https://vitadb.rinnegatamante.it/#/info/205) 等自制应用商店：[vitadb/wiliwili](https://vitadb.rinnegatamante.it/#/info/1164)
+按顺序推荐下载 [VitaDB Downloader](https://vitadb.rinnegatamante.it/#/info/877) 或 [EasyVPK](https://vitadb.rinnegatamante.it/#/info/558) 或  [Better Homebrew Browser](https://vitadb.rinnegatamante.it/#/info/734) 或 [Vita HomeBrew Browser](https://vitadb.rinnegatamante.it/#/info/205) 等自制应用商店：[vitadb/wiliwili](https://vitadb.rinnegatamante.it/#/info/1164)
 
 
 ### 我的switch会因为使用wiliwili而被ban吗
