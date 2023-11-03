@@ -42,6 +42,8 @@
 ## 硬解
   除PS4外，其他平台均支持硬解（PC平台默认关闭），在视频页面全屏按 手柄左侧功能键（PC上为F1）可以查看详细信息，如果显示有 `Hardware Decode: no` 则说明未开启硬解。
 
+  默认提供的switch安装包为 OpenGL 版本，最高支持硬解播放 4k@30，你也可以下载到支持原生图形 api 的 [deko3d 版本](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/yoga)，可以流畅播放 4k@60，不过可能会偶尔崩溃。  
+
   Windows下，如果硬解开启出现问题，可以尝试将项目下的 libmpv-2.dll 替换为[官方最新版](https://sourceforge.net/projects/mpv-player-windows/files/libmpv/)。
 
   部分平台需要显式地指定硬解方案，才能正常开启硬解，请参考下方的 [自定义硬解](#自定义硬解)。
@@ -131,9 +133,6 @@ hue=0
   3. 重启应用，在视频播放页点击播放器右上角小齿轮，在弹出的设置页面选择你自定义的配置即可
 
 ## 自定义硬解
-> Nintendo Switch 硬解支持，目前在[deko3d分支测试版](https://github.com/xfangfang/wiliwili/actions/workflows/build.yaml?query=branch%3Adeko3d)可下载。  
-> deko3d 版可播放 4k 60帧视频，性能更佳不过暂时还不稳定。  
-> 推荐下载不带后缀的版本( OpenGL 版)，多了一次CPU拷贝，无法流畅播放4k，不过可以流畅播放 1080p 60帧，硬解的同时保持了稳定性。
 
 在 mpv 默认识别的硬解在你的设备上不起作用或效果不佳时，可以尝试自定义硬解。  
 在自定义硬解前，可以先在设备上直接使用 mpv 调试清楚再修改。
