@@ -27,15 +27,6 @@
    如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)  
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
-测试版更新内容：
- - 修复直播弹幕显示过少的问题 感谢[maye174](https://github.com/maye174)
- - 修复部分直播间无法获取直播链接
- - 修复评论区动图不显示（还是不会动，但是能显示了）
- - 修正 PSV/PS4 视频播放器跳转快捷键（△ + R1 => □ + R1）
- - 直播页UI调整 感谢[maye174](https://github.com/maye174)
- - 直播页显示更多报错提醒（播放错误/未开播/轮播/大航海专属）
- - 应用更新提醒变得更好看了（需要下次更新时候才能看到）
-
 # 2. 使用指南
 
 更多说明可以在应用内找到，入口在：设置 - 实用工具 - 使用教程
