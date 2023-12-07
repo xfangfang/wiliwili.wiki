@@ -264,7 +264,7 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DUSE_SDL2=ON`
 8. 资源文件相关
  - `-DUSE_LIBROMFS=ON` 默认关，将应用资源文件打包进可执行文件 （可以将应用打包为单一可执行文件）
- - `-DCUSTOM_RESOURCES_DIR=""` 设置自定义的资源文件路径，默认为执行目录 （打包为 appimage 时比较有用）
+ - `-DCUSTOM_RESOURCES_DIR=""` 设置自定义的资源文件路径，默认为执行目录或安装目录 （打包为 appimage 时比较有用）
 9. 其他
  - `-DUSE_BOOST_FILESYSTEM=ON` 使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
  - `-DWIN32_TERMINAL=ON` Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
