@@ -206,13 +206,14 @@ dlna_name: "wiliwili"
 
 
 # 4. 开发指南
-- Linux
-- macOS
-- Windows
-- Nintendo Switch
-- 树莓派及其他 OpenGL2.1设备
-- 其他非 OpenGL 设备移植
 
+wiliwili 目前支持：
+  - Linux / macOS / Windows （OpenGL 3.2+）
+  - Nintendo Switch / PS4 / PSV
+  - 其他 OpenGL2 / ES2 / ES3 设备 （树莓派等）
+  - 其他非 OpenGL 图形API （DirectX等）
+
+### 拉取项目
 特别需要注意的是，你需要按照 README 所说递归地拉取项目，否则在 library 目录下的第三方依赖均为空目录无法构建。若拉取项目是没有按照 README 所说方式拉取，可以运行：
 
 ```shell
@@ -230,13 +231,73 @@ git submodule update --init --recursive
 git checkout --r dev
 ```
 
+### 编译参数
+
+请参考：[workflow](https://github.com/xfangfang/wiliwili/blob/yoga/.github/workflows/build.yaml)
+
+wiliwili 使用 cmake 控制编译流程：
+
+1. 对于不同平台的编译需要手动进行指定
+ - `-DPLATFORM_DESKTOP=ON`
+ - `-DPLATFORM_PSV=ON`
+ - `-DPLATFORM_PS4=ON`
+ - `-DPLATFORM_SWITCH=ON`
+2. 跳过https证书验证
+ - `-DVERIFY_SSL=ON`
+3. 使用系统路径中的库，而不是从源码重新编译
+ - `-DUSE_SHARED_LIB=ON`
+ - 请参考 [CMakeLists.txt](https://github.com/xfangfang/wiliwili/blob/yoga/CMakeLists.txt)，还可以针对特定的依赖指定需不需要系统库
+4. 禁用部分依赖
+ - `-DDISABLE_OPENCC=ON` 禁用简体转繁体功能
+ - `-DDISABLE_WEBP=ON` 禁用 webp
+5. 播放器相关选项
+ - `-DMPV_SW_RENDER=ON` 软件渲染
+ - `-DMPV_NO_FB=ON` 禁用独立的Framebuffer，搭配 OpenGL2 时会强制启用
+6. 图形 API
+ - `-DUSE_GL3=ON` PC 编译默认选项，其他部分平台不支持修改
+ - `-DUSE_GL2=ON`
+ - `-DUSE_GLES2=ON`
+ - `-DUSE_GLES3=ON`
+ - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
+7. 窗口管理
+ - `-DUSE_GLFW=ON` PC 编译默认选项，其他部分平台不支持修改
+ - `-DUSE_SDL2=ON`
+8. 资源文件相关
+ - `-DUSE_LIBROMFS=ON` 默认关，将应用资源文件打包进可执行文件 （可以将应用打包为单一可执行文件）
+ - `-DCUSTOM_RESOURCES_DIR=""` 设置自定义的资源文件路径，默认为执行目录 （打包为 appimage 时比较有用）
+9. 其他
+ - `-DUSE_BOOST_FILESYSTEM=ON` 使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
+ - `-DWIN32_TERMINAL=ON` Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
+ - `-DINSTALL=ON` Linux 独占，将应用安装到系统路径 （你可以通过 CMAKE_INSTALL_PREFIX 来指定具体的安装目录）
+ - `-DDEBUG_SANITIZER=ON` 开发时推荐开启，在执行时检测内存或指针等相关的问题
+ 
+
+ "using OpenGL 3.2+" OFF)
+option(USE_GL2 "using OpenGL 2.1" OFF)
+option(USE_GLES2 "using OpenGL ES 2.0" OFF)
+option(USE_GLES3`
+
+### PS4/PSV 开发最佳实践
+
+项目针对 PS4 和 PSV 分别提供了docker镜像，开发者无需繁琐地配置本地开发环境。（详情见 README）
+
+在 Apple Silicon 上编译，推荐使用 [OrbStack](https://orbstack.dev) 代替 Docker Desktop，因为前者支持 Rosetta 运行 x86_64 的 Docker 镜像。（大概会有6倍以上的提速效果）
+
+额外地，如果你使用 clion 开发，可以通过配置 docker toolchain 更好地使用镜像。
+
+switch 目前因为硬解支持库更新频繁所以暂时先不维护docker镜像，使用官方镜像 + 第三方包的形式来支持（你可以在本地自己组装一下镜像）。
+
+### UWP 开发
+
+UWP 支持目前仅限 Windows，对于 xbox 设备仍需要一些工作，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
+
+### 其他
+
 常规开发指南，请参考：[#开发](https://github.com/xfangfang/wiliwili#开发)
 
 Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discussions/89)
 
 树莓派及其他 OpenGL2.1 设备，请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)
-
-其他非 OpenGL 设备，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
 
 macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/discussions/151)
 
