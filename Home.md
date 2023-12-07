@@ -252,7 +252,7 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DDISABLE_WEBP=ON` 禁用 webp
 5. 播放器相关选项
  - `-DMPV_SW_RENDER=ON` 软件渲染
- - `-DMPV_NO_FB=ON` 禁用独立的Framebuffer，搭配 OpenGL2 时会强制启用
+ - `-DMPV_NO_FB=ON` 禁用独立的Framebuffer，搭配 OpenGL2 时会强制禁用独立的Framebuffer
 6. 图形 API
  - `-DUSE_GL3=ON` PC 编译默认选项，其他部分平台不支持修改
  - `-DUSE_GL2=ON`
