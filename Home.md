@@ -270,12 +270,6 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DWIN32_TERMINAL=ON` Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
  - `-DINSTALL=ON` Linux 独占，将应用安装到系统路径 （你可以通过 CMAKE_INSTALL_PREFIX 来指定具体的安装目录）
  - `-DDEBUG_SANITIZER=ON` 开发时推荐开启，在执行时检测内存或指针等相关的问题
- 
-
- "using OpenGL 3.2+" OFF)
-option(USE_GL2 "using OpenGL 2.1" OFF)
-option(USE_GLES2 "using OpenGL ES 2.0" OFF)
-option(USE_GLES3`
 
 ### PS4/PSV 开发最佳实践
 
