@@ -243,7 +243,7 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DPLATFORM_PS4=ON`
  - `-DPLATFORM_SWITCH=ON`
 2. 跳过https证书验证
- - `-DVERIFY_SSL=ON`
+ - `-DVERIFY_SSL=OFF`
 3. 使用系统路径中的库，而不是从源码重新编译
  - `-DUSE_SHARED_LIB=ON`
  - 请参考 [CMakeLists.txt](https://github.com/xfangfang/wiliwili/blob/yoga/CMakeLists.txt)，还可以针对特定的依赖指定需不需要系统库
