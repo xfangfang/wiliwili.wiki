@@ -254,9 +254,9 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DMPV_SW_RENDER=ON` 软件渲染
  - `-DMPV_NO_FB=ON` 禁用独立的Framebuffer，搭配 OpenGL2 时会强制禁用独立的Framebuffer
 6. 图形 API
- - `-DUSE_GL3=ON` PC 编译默认选项，其他部分平台不支持修改
- - `-DUSE_GL2=ON`
- - `-DUSE_GLES2=ON`
+ - `-DUSE_GL3=ON` PC 编译默认选项，其他部分平台不支持修改 (OpenGL3.2+)
+ - `-DUSE_GL2=ON` 适合老电脑 或 树莓派这种不支持 GL3+ 的设备
+ - `-DUSE_GLES2=ON` 可以搭配 ANGLE 支持其他图形API
  - `-DUSE_GLES3=ON`
  - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
 7. 窗口管理
