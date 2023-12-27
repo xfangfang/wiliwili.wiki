@@ -41,6 +41,7 @@
   - 新增 [播放器] 强制设置视频比例 （测试：蜡笔小新第五季）
   - 新增 [播放器] 镜像视频（部分设备开启硬解后无法镜像）
   - 新增 [播放器] 进度条可以直接点击
+  - 新增 [播放器] 进度条显示片头片尾标记
   - 新增 [播放器] 高能进度条
   - 新增 [播放器] 菜单防误触锁定
   - 新增 [播放器] 播放结束暂停时显示重播按钮
@@ -175,7 +176,7 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
 若B站未来变更，在应用未更新前，可以手动去配置文件修改此值。定义见: [#qn视频清晰度标识](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#qn视频清晰度标识)
 
 2. 配置项 `video_codec`  
-开启 Dash 源后，可选视频编码，推荐PC端搭配硬解选择 HEVC，Switch 选择 AVC  
+开启 Dash 源后，可选视频编码，推荐搭配硬解选择 HEVC，不支持硬解的设备使用 AVC。  
 目前只设置了三个选项，若B站未来支持更多编码，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频编码代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频编码代码)
 
 3. 配置项 `audio_quality`  
