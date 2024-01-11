@@ -264,30 +264,29 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DPLATFORM_PSV=ON`
  - `-DPLATFORM_PS4=ON`
  - `-DPLATFORM_SWITCH=ON`
-2. 跳过https证书验证
- - `-DVERIFY_SSL=OFF`
-3. 使用系统路径中的库，而不是从源码重新编译
+2. 使用系统路径中的库，而不是从源码重新编译
  - `-DUSE_SHARED_LIB=ON`
  - 请参考 [CMakeLists.txt](https://github.com/xfangfang/wiliwili/blob/yoga/CMakeLists.txt)，还可以针对特定的依赖指定需不需要系统库
-4. 禁用部分依赖
+3. 禁用部分依赖
  - `-DDISABLE_OPENCC=ON` 禁用简体转繁体功能
  - `-DDISABLE_WEBP=ON` 禁用 webp
-5. 播放器相关选项
+4. 播放器相关选项
  - `-DMPV_SW_RENDER=ON` 软件渲染
  - `-DMPV_NO_FB=ON` 禁用独立的Framebuffer，搭配 OpenGL2 时会强制禁用独立的Framebuffer
-6. 图形 API
+ - `-DMPV_BUNDLE_DLL=ON` 搭配后文中的 USE_LIBROMFS 选项使用，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
+5. 图形 API
  - `-DUSE_GL3=ON` PC 编译默认选项，其他部分平台不支持修改 (OpenGL3.2+)
  - `-DUSE_GL2=ON` 适合老电脑 或 树莓派这种不支持 GL3+ 的设备
  - `-DUSE_GLES2=ON` 可以搭配 ANGLE 支持其他图形API
  - `-DUSE_GLES3=ON`
  - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
-7. 窗口管理
+6. 窗口管理
  - `-DUSE_GLFW=ON` PC 编译默认选项，其他部分平台不支持修改
  - `-DUSE_SDL2=ON`
-8. 资源文件相关
+7. 资源文件相关
  - `-DUSE_LIBROMFS=ON` 默认关，将应用资源文件打包进可执行文件 （可以将应用打包为单一可执行文件）
  - `-DCUSTOM_RESOURCES_DIR=""` 设置自定义的资源文件路径，默认为执行目录或安装目录 （打包为 appimage 时比较有用）
-9. 其他
+8. 其他
  - `-DUSE_BOOST_FILESYSTEM=ON` 使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
  - `-DWIN32_TERMINAL=ON` Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
  - `-DINSTALL=ON` Linux 独占，将应用安装到系统路径 （你可以通过 CMAKE_INSTALL_PREFIX 来指定具体的安装目录）
