@@ -16,6 +16,10 @@
 # 1. 下载安装
  - Windows / macOS / Linux / Nintendo Switch / PSV / PS4  
    参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载安装即可 
+ - Windows on ARM  
+   参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载后，在商店安装 [OpenGL兼容包](https://apps.microsoft.com/detail/9NQPSL29BFFF)
+ - Xbox  
+   请前往：[wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc)
  - Steam Deck  
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
  - 树莓派  
