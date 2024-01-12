@@ -50,7 +50,7 @@
 
   默认提供的switch安装包为 OpenGL 版本，最高支持硬解播放 4k@30，你也可以下载到支持原生图形 api 的 [deko3d 版本](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/yoga)，可以流畅播放 4k@60，不过可能会偶尔崩溃。  
 
-  Windows下，如果硬解开启出现问题，可以尝试将项目下的 libmpv-2.dll 替换为[官方最新版](https://sourceforge.net/projects/mpv-player-windows/files/libmpv/)。
+  如果某平台硬解开启出现问题，请发issue反馈
 
   部分平台需要显式地指定硬解方案，才能正常开启硬解，请参考下方的 [自定义硬解](#自定义硬解)。
 
