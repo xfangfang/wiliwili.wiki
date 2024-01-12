@@ -31,6 +31,9 @@
    如果不知道如何从 Github-Actions 下载软件，这里是 [教程](https://xfangfang.github.io/036)  
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
+测试版更新内容
+ - 暂无
+
 # 2. 使用指南
 
 更多说明可以在应用内找到，入口在：设置 - 实用工具 - 使用教程
