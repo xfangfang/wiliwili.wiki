@@ -279,7 +279,10 @@ switch 目前因为硬解支持库更新频繁所以暂时先不维护docker镜�
 
 ### UWP 开发
 
-UWP 支持目前仅限 Windows，对于 xbox 设备仍需要一些工作，请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69)
+UWP 有两个版本，其一是 windows only 的 xmake 版，你可以从 github action 下载到。其二是同时支持 xbox 和 windows 的 vs 版 [ikas-mc/wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc/releases)
+
+更新的进展请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69) [#221](https://github.com/xfangfang/wiliwili/issues/221) 
+
 
 ### 其他
 
@@ -294,10 +297,10 @@ macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/di
 # 5. 常见问题
 
 ### 什么游戏主机支持安装wiliwili
-1. 目前 wiliwili 支持 psv/ps4/switch
+1. 目前 wiliwili 支持 psv/ps4/switch/xbox
 2. 对于 psv/ps4/switch 需要越狱你的主机。
-3. 原则上 wiliwili 只支持最新系统版本运行，非最新系统遇到软件bug请不要反馈。
-4. 对于 xbox 目前还有一些问题，请参考：[#221](https://github.com/xfangfang/wiliwili/issues/221)
+3. 对于 xbox 需要你拥有开发者账号，手动侧载安装包。
+4. 原则上 wiliwili 只支持最新系统版本运行，非最新系统遇到软件bug请不要反馈。
 
 ### switch 相册打开 wiliwili 大气层报错 2168-****
 建议使用FAT32内存卡重做系统，或重新拷贝 wiliwili.nro 。  
