@@ -234,7 +234,7 @@ git checkout --r dev
 
 wiliwili 使用 cmake 控制编译流程：
 
-1. 对于不同平台的编译需要手动进行指定
+1. 对于不同平台的编译需要手动进行指定（必选）
  - `-DPLATFORM_DESKTOP=ON`
  - `-DPLATFORM_PSV=ON`
  - `-DPLATFORM_PS4=ON`
@@ -246,26 +246,26 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DDISABLE_OPENCC=ON` 禁用简体转繁体功能
  - `-DDISABLE_WEBP=ON` 禁用 webp
 4. 播放器相关选项
- - `-DMPV_SW_RENDER=ON` 软件渲染
- - `-DMPV_NO_FB=ON` 禁用独立的Framebuffer，搭配 OpenGL2 时会强制禁用独立的Framebuffer
- - `-DMPV_BUNDLE_DLL=ON` 搭配后文中的 USE_LIBROMFS 选项使用，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
+ - `-DMPV_SW_RENDER=ON` 默认关，软件渲染
+ - `-DMPV_NO_FB=ON` 默认关，禁用独立的Framebuffer，搭配 -DUSE_GL2=ON 时会强制开启此选项 (PSV 不推荐开启此选项)
+ - `-DMPV_BUNDLE_DLL=ON` 默认关，搭配后文中的 USE_LIBROMFS 选项使用，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
 5. 图形 API
- - `-DUSE_GL3=ON` PC 编译默认选项，其他部分平台不支持修改 (OpenGL3.2+)
+ - `-DUSE_GL3=ON` PC/SWITCH 编译默认选项 (OpenGL3.2+)
  - `-DUSE_GL2=ON` 适合老电脑 或 树莓派这种不支持 GL3+ 的设备
- - `-DUSE_GLES2=ON` 可以搭配 ANGLE 支持其他图形API
- - `-DUSE_GLES3=ON`
+ - `-DUSE_GLES2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 GLES2)
+ - `-DUSE_GLES3=ON` 可以搭配 ANGLE 支持其他图形API
  - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
 6. 窗口管理
- - `-DUSE_GLFW=ON` PC 编译默认选项，其他部分平台不支持修改
- - `-DUSE_SDL2=ON`
+ - `-DUSE_GLFW=ON` PC/SWITCH 编译默认选项
+ - `-DUSE_SDL2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 SDL2)
 7. 资源文件相关
  - `-DUSE_LIBROMFS=ON` 默认关，将应用资源文件打包进可执行文件 （可以将应用打包为单一可执行文件）
  - `-DCUSTOM_RESOURCES_DIR=""` 设置自定义的资源文件路径，默认为执行目录或安装目录 （打包为 appimage 时比较有用）
 8. 其他
- - `-DUSE_BOOST_FILESYSTEM=ON` 使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
- - `-DWIN32_TERMINAL=ON` Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
- - `-DINSTALL=ON` Linux 独占，将应用安装到系统路径 （你可以通过 CMAKE_INSTALL_PREFIX 来指定具体的安装目录）
- - `-DDEBUG_SANITIZER=ON` 开发时推荐开启，在执行时检测内存或指针等相关的问题
+ - `-DUSE_BOOST_FILESYSTEM=ON` 默认关，使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
+ - `-DWIN32_TERMINAL=ON` 默认关，Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
+ - `-DINSTALL=ON` 默认关，Linux 独占，将应用安装到系统路径 （你可以通过 CMAKE_INSTALL_PREFIX 来指定具体的安装目录）
+ - `-DDEBUG_SANITIZER=ON` 默认关，开发时推荐开启，在执行时检测内存或指针等相关的问题
 
 ### PS4/PSV 开发最佳实践
 
