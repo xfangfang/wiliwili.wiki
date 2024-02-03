@@ -32,9 +32,9 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
 测试版更新内容
- - 搜索页添加更详细的搜索分类
+ - 搜索页添加更详细的搜索分类，同时减少不必要的网络请求
  - [PC] 视频分享对话框支持分享到更多平台
- - [播放器] 部分平台支持触摸调节背光设置 (switch)
+ - [播放器] 部分平台支持触摸调节背光设置 (switch, Windows)
  - [播放器] rt/zr/r2 + 上下方向键快速调节音量
 
 # 2. 使用指南
