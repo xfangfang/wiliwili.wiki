@@ -63,7 +63,7 @@ PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/4
 [vd-lavc-skiploopfilter](https://mpv.io/manual/stable/#options-vd-lavc-skiploopfilter): all  
 [vd-lavc-fast](https://mpv.io/manual/stable/#options-vd-lavc-fast): yes
 
-在 switch / psv 软解时、或使用 ps4 播放 4k 视频时推荐开启，播放体验更好而且画面损失基本属于不说就看不出来。
+在 switch / psv 软解时、或使用 ps4 播放 4k 视频时推荐开启，播放体验更好的情况下轻微损失画质。
 
 #### 硬件硬解
 在开启硬解时，设置了 mpv 选项：[hwdec](https://mpv.io/manual/stable/#options-hwdec): auto-safe  
