@@ -52,18 +52,68 @@
 如果使用过程中遇到问题，如：黑屏、无法访问网络等，请查阅本文第五节。 
 
 ## 快捷键
- PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
+PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
 
-## 硬解
-  除PS4外，其他平台均支持硬解（PC平台默认关闭），在视频页面全屏按 手柄左侧功能键（PC上为F1）可以查看详细信息，如果显示有 `Hardware Decode: no` 则说明未开启硬解。(switch 的 ubuntu 系统除外，那个硬解实现思路不同，无论怎么显示都开了硬解)
+## 应用设置功能解读
 
-  PSV 能够流畅硬解 360P，同时勉强播放720P，至于480P则效果最差（我也不是很懂为什么480P效果更差，了解的朋友可以发条issue讨论一下，感谢）
+针对不同平台优化，不同平台下的默认设置不同，如果你不知道究竟该怎么选择，那么推荐什么也不修改，默认的配置就足够使用了。如果你不了解具体某个选项的功能也推荐不要盲目修改。
 
-  默认提供的switch安装包为 OpenGL 版本，最高支持硬解播放 4k@30，你也可以下载到支持原生图形 api 的 [deko3d 版本](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/yoga)，可以流畅播放 4k@60，不过可能会偶尔崩溃。  
+#### 低画质解码
+开启了两个 mpv 选项：  
+[vd-lavc-skiploopfilter](https://mpv.io/manual/stable/#options-vd-lavc-skiploopfilter): all  
+[vd-lavc-fast](https://mpv.io/manual/stable/#options-vd-lavc-fast): yes
 
-  如果某平台硬解开启出现问题，请发issue反馈
+在 switch / psv 软解时、或使用 ps4 播放 4k 视频时推荐开启，播放体验更好而且画面损失基本属于不说就看不出来。
 
-  部分平台需要显式地指定硬解方案，才能正常开启硬解，请参考下方的 [自定义硬解](#自定义硬解)。
+#### 硬件硬解
+在开启硬解时，设置了 mpv 选项：[hwdec](https://mpv.io/manual/stable/#options-hwdec): auto-safe  
+
+除PS4外，其他平台均支持硬解（PC平台默认关闭），在视频页面全屏按 手柄左侧功能键（PC上为F1）可以查看详细信息，如果显示有 `Hardware Decode: no` 则说明未开启硬解。(switch 的 ubuntu 系统除外，那个硬解实现思路不同，无论怎么显示都开了硬解)
+
+PSV 能够流畅硬解 360P，同时勉强播放720P，至于480P则效果最差（我也不是很懂为什么480P效果更差，了解的朋友可以发条issue讨论一下，感谢）
+
+默认提供的switch安装包为 OpenGL 版本，最高支持硬解播放 4k@30，你也可以下载到支持原生图形 api 的 [deko3d 版本](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/yoga)，可以流畅播放 4k@60，不过可能会偶尔崩溃。  
+
+部分平台需要显式地指定硬解方案，才能正常开启硬解，请参考下方的 [自定义硬解](#自定义硬解)。
+
+#### 解码缓存
+关闭时设置了 mpv 选项： [cache](https://mpv.io/manual/stable/#options-cache): no  
+开启时设置了:  
+[demuxer-max-bytes](https://mpv.io/manual/stable/#options-demuxer-max-bytes): `N`MiB  
+[demuxer-max-back-bytes](https://mpv.io/manual/stable/#options-demuxer-max-back-bytes): `N/2`MiB
+
+在播放中预先缓存指定大小的视频数据，避免网络波动导致频繁加载，推荐设置成 10MB 就足够了。
+
+#### 视频格式/视频编码/视频音质
+这个选项只控制用户上传视频和番剧（换句话说就是和直播没有关系）
+
+当选择视频格式为 Dash 时，可以调节优先获取哪个 视频编码/视频音质，根据你的设备来选择，如果不知道如何选择，保持默认值即可。  
+当视频格式为 flv/mp4 时，获取最高 1080p 的 h264 视频，仅用作备份使用。
+
+#### 图片设置
+- 缓存数量：表示究竟有多少张图像会缓存在内存中，在图像失去引用时（比如列表中滑出屏幕外的卡片）将图片加入缓存队列，当缓存占满时根据这个选项的数值大小按照最近最少使用规则移出图片。
+- 加载线程：同一时间加载多少张图片，这个数值越大图片加载速度就会相应越快（会根据设备的网速和性能有一个上限）
+
+#### 网络设置
+- TLS 验证：开启后网络访问更加安全，如果你访问网络时显示无网络，那么可以尝试关闭这个选项测试看看。
+- 应用代理：设置 http 或 socks5 代理（部分平台不支持）
+
+#### TV 风格搜索页
+开启此选项后，点击应用内搜索会进入一个 TV 端风格的搜索页，附带关键字首字母搜索联想，适合掌机用户。
+
+#### TV 风格播放器
+开启此选项后：
+1. 焦点可以选到控制条上，通过确定键选中并调整，再次点击确定完成进度调整（之前：无法通过方向键调整进度）
+2. osd 隐藏状态下，按下确定键显示 osd。（之前：确定键控制播放和暂停）
+3. 全屏时 osd 显示状态下按返回键隐藏 osd，隐藏后再按返回键退出全屏。（之前：返回键控制直接退出全屏）
+
+所以如果你的设备能连接到一个蓝牙遥控器，那么就能通过这个遥控器完整控制 wiliwili 了。
+
+#### 界面缩放
+调整应用文字和组件尺寸以适应不同屏幕大小。
+
+#### 键位图标
+下方提示栏显示的图标风格，目前在 pc 平台有三种风格可选 （xbox、playstation、keyboard）。你可以在应用配置目录放置 icon.ttf 文件来设置自定义图标，查看下一节获取详细信息。
 
 # 3. 合理配置
 本节包含：
