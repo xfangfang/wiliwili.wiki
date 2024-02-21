@@ -52,7 +52,15 @@
 如果使用过程中遇到问题，如：黑屏、无法访问网络等，请查阅本文第五节。 
 
 ## 快捷键
-PC端键盘快捷键：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
+可以开启设置中的提示栏，对大部分快捷键都会有提示
+PC 端按键映射：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
+
+## 应用内未显示在下方提示栏中的快捷键
+
+<img width="705" alt="image" src="https://user-images.githubusercontent.com/16631584/207247148-84439b57-2aae-4b4e-8b03-48a7195515bb.png">
+
+注1: 快进倍速设定为2倍速；单次进度跳转10秒  
+注2: RT + 方向键上下 可以快速调节音量 （实验功能，随时更改）
 
 ## 应用设置功能解读
 
