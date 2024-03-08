@@ -388,7 +388,7 @@ macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/di
 有用户反馈：安装系统固件时选择只有 FAT32 驱动的安装方式后问题消失。（这需要你的内存卡格式化为FAT32格式）
 
 ### switch 播放器彩屏报错
-更新软件版本到最新，尽量不要使用hevc格式，老版本可在设置中关闭视频缓存来缓解。  
+可在设置中关闭视频缓存或关闭硬解来缓解。  
 
 ### switch 开启 wiliwili 后，进入相册死机
 可能是 sysdvr 插件造成的问题，详细讨论: [#254](https://github.com/xfangfang/wiliwili/issues/254)
