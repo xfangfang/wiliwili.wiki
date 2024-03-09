@@ -446,22 +446,23 @@ DLNA投屏能否正常使用主要和网络环境相关，在普通局域网内�
 额外的，如果你正在使用 `盗版视频app` 向 wiliwili 投屏，可能出现能投但是不能播，对于这种情况 wiliwili 不给予处理。  
 如果在 PS4 上使用 wiliwili，可能会遇到部分客户端 （迅雷、wiliwili 本身的DLNA投射）无法搜索到 PS4 的情况，这是由于这些客户端的 DLNA 协议实现不完全导致的。[详情](https://github.com/Cpasjuste/pplay/issues/79#issuecomment-1782916011)
 
-### Flatpak unable open dir
+### Linux 下通过 Flatpak 安装，无法从应用内打开网页或本地目录
 
+wiliwili 使用 `xdg-open` 来打开外部路径（网页或配置目录），可能存在打开错误的应用或者无响应的情况，这里以 KDE 下，修复打开目录为例：
+
+1. 先运行：`gio mime inode/directory`，这时会返回默认设置的用于打开目录的应用，一般出现问题时会返回一个错误的应用。
+
+2. 设置自定义的配置，这里使用 dolphin （KDE下的文件管理）来打开目录。
 ```
 sudo su
 echo -e "[Default Applications]\ninode/directory=org.kde.dolphin.desktop" >> /etc/xdg/mimeapps.list
 ```
 
+3. 再次运行 `gio mime inode/directory` 能看到默认应用已经设置正确。
 ```
 (deck@steamdeck ~)$ gio mime inode/directory
 Default application for “inode/directory”: org.kde.dolphin.desktop
-
-(deck@steamdeck xdg)$ cat /etc/xdg/mimeapps.list 
-[Default Applications]
-inode/directory=org.kde.dolphin.desktop
 ```
-
 
 
 ### 如何反馈问题
