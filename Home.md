@@ -446,6 +446,24 @@ DLNA投屏能否正常使用主要和网络环境相关，在普通局域网内�
 额外的，如果你正在使用 `盗版视频app` 向 wiliwili 投屏，可能出现能投但是不能播，对于这种情况 wiliwili 不给予处理。  
 如果在 PS4 上使用 wiliwili，可能会遇到部分客户端 （迅雷、wiliwili 本身的DLNA投射）无法搜索到 PS4 的情况，这是由于这些客户端的 DLNA 协议实现不完全导致的。[详情](https://github.com/Cpasjuste/pplay/issues/79#issuecomment-1782916011)
 
+### Flatpak unable open dir
+
+```
+sudo su
+echo -e "[Default Applications]\ninode/directory=org.kde.dolphin.desktop" >> /etc/xdg/mimeapps.list
+```
+
+```
+(deck@steamdeck ~)$ gio mime inode/directory
+Default application for “inode/directory”: org.kde.dolphin.desktop
+
+(deck@steamdeck xdg)$ cat /etc/xdg/mimeapps.list 
+[Default Applications]
+inode/directory=org.kde.dolphin.desktop
+```
+
+
+
 ### 如何反馈问题
 推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
 
