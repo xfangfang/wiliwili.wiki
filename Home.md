@@ -421,6 +421,11 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 ##### psv
 按顺序推荐下载 [VitaDB Downloader](https://vitadb.rinnegatamante.it/#/info/877) 或 [EasyVPK](https://vitadb.rinnegatamante.it/#/info/558) 或  [Better Homebrew Browser](https://vitadb.rinnegatamante.it/#/info/734) 或 [Vita HomeBrew Browser](https://vitadb.rinnegatamante.it/#/info/205) 等自制应用商店：[vitadb/wiliwili](https://vitadb.rinnegatamante.it/#/info/1164)
 
+### ps4 联网如何保证主机安全
+联网主要防范系统升级，当然即使出现升级提示只要正确取消，也不会有任何影响。要做到安全联网，首先需要屏蔽系统更新，这一步通过在浏览器中选择来完成。
+然后是设置 DNS，有两个操作方式，任选其一即可：
+1. 配置专门用于屏蔽系统联网请求的 DNS,参考：[Al-Azif/ps4-exploit-host](https://github.com/Al-Azif/ps4-exploit-host?tab=readme-ov-file#using-remote-dns-run-nothing-locally)
+2. 【推荐】在浏览器缓存越狱页面之后，设置一个不存在的 DNS，这会阻止几乎所有系统联网请求（不影响串流和 wiliwili）。
 
 ### 我的switch会因为使用wiliwili而被ban吗
 首先每台破解设备都有被ban的风险，使用这个软件需要自负风险。  
@@ -439,7 +444,7 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 
 ### 无法播放视频
 - 检查自己的DNS，有些DNS服务器无法解析B站视频链接
-- 海外用户可能存在部分问题，因为作者测试不到各种情况，所以推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
+- 海外用户可能存在部分问题(比如单栈ipv6导致的部分功能不可用)，因为作者测试不到各种情况，所以推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
 
 ### API错误
 有可能是网络不好导致的，也可能是B站API变更导致的，可以到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
