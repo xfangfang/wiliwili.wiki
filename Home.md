@@ -137,7 +137,7 @@ PSV 能够流畅硬解 360P，同时勉强播放720P，至于480P则效果最差
 本节包含：
  - 自定义界面布局
  - 自定义手柄支持
- - 自定义字体/按键图标
+ - 自定义字体/按键图标/emoji
  - 自定义PC端快捷键
  - 自定义播放器配置
  - 自定义着色器
@@ -163,9 +163,12 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 关于这个文件如何生成与如何修改，请参考：[SDL_GameControllerDB](https://github.com/gabomdq/SDL_GameControllerDB/)  
 相关讨论：[#54](https://github.com/xfangfang/wiliwili/issues/54)  
 
-## 自定义字体/按键图标
+## 自定义字体/按键图标/emoji
+
 字体即为应用内使用的字体，设置自定义字体后会优先调用自定义字体包含的字形。  
+
 按键图标是当开启底部提示栏时（默认开启），快捷键对应的图标，应用（非switch客户端）内置了 xbox、ps 和 键盘 三种自定义图标包，如果你不是很喜欢，也可以仿照这些图标自己绘制。  
+
 请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
 
 ## 自定义PC端快捷键
