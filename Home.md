@@ -329,7 +329,7 @@ wiliwili 使用 cmake 控制编译流程：
 4. 播放器相关选项
  - `-DMPV_SW_RENDER=ON` 默认关，软件渲染
  - `-DMPV_NO_FB=ON` 默认关，禁用独立的Framebuffer，搭配 -DUSE_GL2=ON 时会强制开启此选项 (PSV 不推荐开启此选项)
- - `-DMPV_BUNDLE_DLL=ON` 默认关，搭配后文中的 USE_LIBROMFS 选项使用，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
+ - `-DMPV_BUNDLE_DLL=ON` 默认关，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
 5. 图形 API
  - `-DUSE_GL3=ON` PC/SWITCH 编译默认选项 (OpenGL3.2+)
  - `-DUSE_GL2=ON` 适合老电脑 或 树莓派这种不支持 GL3+ 的设备
