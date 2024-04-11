@@ -336,6 +336,7 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DUSE_GLES2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 GLES2)
  - `-DUSE_GLES3=ON` 可以搭配 ANGLE 支持其他图形API
  - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
+ - `-DUSE_D3D=ON` windows下获取更好的性能, Windows only
 6. 窗口管理
  - `-DUSE_GLFW=ON` PC/SWITCH 编译默认选项
  - `-DUSE_SDL2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 SDL2)
