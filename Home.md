@@ -342,6 +342,7 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DUSE_SDL2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 SDL2)
 7. 资源文件相关
  - `-DUSE_LIBROMFS=ON` 默认关，将应用资源文件打包进可执行文件 （可以将应用打包为单一可执行文件）
+ - `-DLIBROMFS_PREBUILT_GENERATOR=libromfs-generator` 在开启 LIBROMFS 时，交叉编译需要手动指定 generator，如何构建 generator 请参考 `library/borealis/build_libromfs_generator.sh`
  - `-DCUSTOM_RESOURCES_DIR=""` 设置自定义的资源文件路径，默认为执行目录或安装目录 （打包为 appimage 时比较有用）
 8. 其他
  - `-DUSE_BOOST_FILESYSTEM=ON` 默认关，使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
