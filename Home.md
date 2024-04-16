@@ -154,7 +154,7 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 
 修改布局不需要对编程十分了解，参考已有的布局修改即可。
 
-详细说明：[#94](https://github.com/xfangfang/wiliwili/issues/94)
+详细说明：[wiliwili_theme](https://github.com/xfangfang/wiliwili_theme)
 
 ## 自定义手柄支持
 
