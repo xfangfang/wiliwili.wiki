@@ -39,6 +39,7 @@
  - [SteamDeck] 游戏模式下自动打开内置输入法
  - [SteamDeck] 支持从内置的网页浏览器打开网页
  - [SteamDeck] 非 flatpak 安装时支持屏幕亮度调节
+ - [macOS] 修正广色域屏幕下显示颜色不正确
  - [Windows] 标题栏配色跟随系统设置
  - [Windows] x86 提供单独的可执行文件
  - [Windows] 支持加载外部 libmpv (将dll放置在软件同目录)
