@@ -371,6 +371,9 @@ macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/di
 3. 对于 xbox 需要你拥有开发者账号，手动侧载安装包。
 4. 原则上 wiliwili 只支持最新系统版本运行，非最新系统遇到软件bug请不要反馈。
 
+### SteamDeck 自动熄屏怎么办
+安装插件：https://github.com/xfangfang/DeckyInhibitScreenSaver
+
 ### switch 相册打开 wiliwili 大气层报错 2168-****
 建议使用FAT32内存卡重做系统，或重新拷贝 wiliwili.nro 。  
 2168 报错应该是cpu执行到了错误的指令导致的，说明当前执行的文件并不是可用的可执行文件。  
