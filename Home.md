@@ -32,7 +32,8 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
 #### 测试版更新内容
- - [Windows] 修复不显示emoji的问题 
+ - [Windows] 修复 不显示emoji
+ - [Windows] 修复 开启代理时无法播放视频
  - 修复 直播间轮播视频时，页面不断产生提示
  - 修复 部分视频 API 报错
  - 优化 支持更多的 DLNA 投屏客户端向 wiliwili 投放视频
