@@ -284,6 +284,16 @@ dlna_name: "wiliwili"
 "on_top_window_height": 480,
 ```
 
+## 自定义触摸滑动速度
+
+如果你认为在触摸操作时，列表滑动速度过快或过慢，可以调整滚动速度（单位：%）
+
+```
+"scroll_speed": 100
+```
+
+100 表示默认速度（Windows下默认为 150）
+
 # 4. 开发指南
 
 wiliwili 目前支持：
