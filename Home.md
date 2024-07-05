@@ -32,7 +32,8 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
 #### 测试版更新内容
- - 暂无
+ - 屏蔽应援团相关聊天页
+ - 更详细地显示网络报错
 
 #### 已知问题
  - [switch] 开启硬解 + 解码缓存 会导致长时间播放后花屏，二者任意关闭其一即可临时解决，如果你对于这个问题有任何想法（比如可能的原因、快速稳定触发的方法等 欢迎开一个 issue 讨论）
