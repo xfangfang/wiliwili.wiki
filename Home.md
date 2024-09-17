@@ -78,7 +78,7 @@ wiliwili 已经针对不同平台进行了优化，不同平台下的默认设�
 [vd-lavc-skiploopfilter](https://mpv.io/manual/stable/#options-vd-lavc-skiploopfilter): all  
 [vd-lavc-fast](https://mpv.io/manual/stable/#options-vd-lavc-fast): yes
 
-在 switch / psv 软解时、或使用 ps4 播放 4k 视频时推荐开启，播放体验更好的情况下轻微损失画质。
+在 switch / psv 软解时、或使用 ps4 播放 4k 视频时推荐开启，播放流畅度更好的情况下轻微损失画质。
 
 #### 硬件解码
 在开启硬解时，设置了 mpv 选项：[hwdec](https://mpv.io/manual/stable/#options-hwdec): auto-safe  
