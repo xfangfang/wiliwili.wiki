@@ -36,7 +36,9 @@
  - 【修复】Windows 中文用户名无法正确加载配置文件
  - 【修复】Linux Wayland 下分辨率及输入法相关问题
  - 【修复】Linux Wayland 部分桌面环境下无法阻止系统锁屏
- - 【新增】Linux 原生触摸支持
+ - 【新增】Linux 原生触摸支持 ( X11 + Wayland )
+ - 【新增】PSV 支持 Https 访问（需要安装 [iTLS-Enso](https://github.com/SKGleba/iTLS-Enso) )
+ - 【修复】32位系统下(如PSV)，无法刷新评论/无法展开评论详情
  - 【修复】视频分享对话框关闭时可能导致应用闪退
  - 【修复】聊天窗口关闭时可能导致应用闪退
  - 【修复】首页推荐显示有空白视频卡片
