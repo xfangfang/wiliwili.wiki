@@ -406,7 +406,9 @@ switch 目前因为硬解支持库更新频繁所以暂时先不维护docker镜�
 
 ### UWP 开发
 
-UWP 有两个版本，其一是 windows only 的 xmake 版，你可以从 github action 下载到。其二是同时支持 xbox 和 windows 的 vs 版 [ikas-mc/wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc/releases)
+UWP 有两个版本，其一是 windows only 的 xmake 版。其二是同时支持 xbox 和 windows 的 vs 版 [ikas-mc/wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc/releases)
+
+对于 xmake 版，请参考项目根目录下的 xmake 脚本和 workflow 文件进行编译，因为目前默认提供的 Windows 版已经将图形 API 切换为 D3D11, 理论上性能与 UWP 一致，所以暂停了 xmake 编译脚本的维护，使用 xmake 进行编译时可能会遇到部分依赖库缺失的问题。
 
 更新的进展请参考：[#69](https://github.com/xfangfang/wiliwili/issues/69) [#221](https://github.com/xfangfang/wiliwili/issues/221) 
 
