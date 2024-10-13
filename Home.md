@@ -216,6 +216,10 @@ hue=0
   "profiles": [
     {
       "name": "SSimSuperRes (这里写自定义的配置名称)",
+      "settings": [
+        ["video-rotate", "270"],
+        ["profile", "你可以在settings下指定 mpv 的各种参数"],
+      ],
       "shaders": [
         "SSimSuperRes.glsl （这里写入 shaders 目录下的文件名，可以同时指定多个）",
         "Another.glsl"
