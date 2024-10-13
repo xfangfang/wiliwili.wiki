@@ -76,11 +76,11 @@ PC 端额外的快捷键（注意在输入法开启的状态下，快捷键不�
 wiliwili 已经针对不同平台进行了优化，不同平台下的默认设置不同，如果你不知道究竟该怎么选择，那么推荐不要修改默认配置。如果你不了解具体某个选项的功能也推荐不要盲目修改。
 
 #### 低画质解码
-开启了两个 mpv 选项：  
+开启了两个 mpv 选项 和 [fast profile](https://github.com/mpv-player/mpv/blob/228f38606ba03b2871567de75c1df4ff6bb61d09/etc/builtin.conf#L43-L51)：  
 [vd-lavc-skiploopfilter](https://mpv.io/manual/stable/#options-vd-lavc-skiploopfilter): all  
 [vd-lavc-fast](https://mpv.io/manual/stable/#options-vd-lavc-fast): yes
 
-在 switch / psv 软解时、或使用 ps4 播放 4k 视频时推荐开启，播放流畅度更好的情况下轻微损失画质。
+推荐开启，对视频观感影响不大的同时降低了 CPU/GPU 占用。
 
 #### 硬件解码
 在开启硬解时，设置了 mpv 选项：[hwdec](https://mpv.io/manual/stable/#options-hwdec): auto-safe  
