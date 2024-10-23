@@ -17,7 +17,7 @@
  - Windows / macOS / Linux / Nintendo Switch / PSV / PS4  
    - 参考 [项目首页](https://github.com/xfangfang/wiliwili) 说明下载安装即可  
    - macOS 10.11-10.14 请下载带有 10.11 后缀的版本  
-   - windows 用户请先尝试不带 OldGPU 后缀的默认版，如遇问题再使用OldGPU版本：https://github.com/xfangfang/wiliwili/discussions/414  
+   - windows 用户请先尝试不带 OldGPU 后缀的默认版，如遇问题再使用OldGPU版本：[#414](https://github.com/xfangfang/wiliwili/discussions/414)  
  - Xbox  
    请前往：[wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc)
  - Steam Deck  
