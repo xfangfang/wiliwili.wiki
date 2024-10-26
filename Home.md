@@ -32,7 +32,7 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
 #### 测试版更新内容
- - 暂无
+ - 【修复】播放器通过快捷键快进快退后，不自动隐藏进度条
 
 # 2. 使用指南
 
