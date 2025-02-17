@@ -250,14 +250,15 @@ FLV/MP4 只有 1080P 和 360P 两种分辨率，作为Dash格式出错时的备�
 目前只设置了三个选项，若B站未来支持更多音频音质，在应用未更新前，可以手动去配置文件修改此值。定义见：[#视频伴音音质代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频伴音音质代码)
 
 ## 自定义视频最大清晰度
-部分设备播放能力不同，可能出现：能正常硬解横屏4K视频，无法硬解4K竖屏视频的情况。  
+部分设备播放能力有限，可能出现：能正常硬解横屏4K视频，无法流畅硬解4K竖屏视频的情况。  
 这时，你可以分别限定竖屏和横屏视频的最大的清晰度。
 
 横屏视频：`video_quality_landscape_max`
 竖屏视频：`video_quality_portrait_max`
 
 视频清晰度的定义见：[#视频编码代码](https://github.com/SocialSisterYi/bilibili-API-collect/blob/master/docs/video/videostream_url.md#视频编码代码)
-PSV默认限制：横屏清晰度 720P；竖屏清晰度：480P
+
+PSV默认限制：横屏清晰度 720P；竖屏清晰度：480P  
 其他平台无默认限制。
 
 ## 自定义帧数限制
