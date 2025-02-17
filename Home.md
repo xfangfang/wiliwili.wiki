@@ -33,15 +33,18 @@
 
 #### 测试版更新内容
  - 【新增】Windows 新版本自动推送到 WinGet
- - 【新增】PSV GXM图形API支持，全方位提升应用流畅度
+ - 【新增】PSV 全方位提升应用流畅度
  - 【新增】PSV 支持通过 CapUnlocker 调用系统保留 CPU
+ - 【新增】PSV 支持弹幕智能防挡
+ - 【新增】搜索页面高亮搜索关键字
+ - 【新增】支持从聊天页面跳转到指定视频
  - 【修复】播放器通过快捷键快进快退后，不自动隐藏进度条
  - 【修复】字幕显示错乱
  - 【修复】部分系统不显示视频卡片角标
- - 【新增】搜索页面高亮搜索关键字
- - 【新增】支持从聊天页面跳转到指定视频
- - 【优化】关闭 TLS 验证后使用 HTTP 进行请求（提升低端设备网络请求速度）
+ - 【优化】提升网络请求速度
  - 【优化】避免 MPV 在本地目录缓存着色器（保持配置文件夹整洁）
+ - 【调整】关闭 TLS 验证后使用 HTTP 进行请求
+ - 【其他】UI 微调、性能改善与不易察觉的bug修复
 
 # 2. 使用指南
 
@@ -425,11 +428,15 @@ macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/di
 ### 什么游戏主机支持安装wiliwili
 1. 目前 wiliwili 支持 psv/ps4/switch/xbox
 2. 对于 psv/ps4/switch 需要越狱你的主机。
-3. 对于 xbox 需要你拥有开发者账号，手动侧载安装包。
+3. 对于 xbox 需要你拥有开发者账号，手动侧载安装包/或从应用商店搜索 Wiliwili: [#468](https://github.com/xfangfang/wiliwili/issues/468)。
 4. 原则上 wiliwili 只支持最新系统版本运行，非最新系统遇到软件bug请不要反馈。
 
 ### SteamDeck 自动熄屏怎么办
 安装插件：https://github.com/xfangfang/DeckyInhibitScreenSaver
+
+### switch 扫码无法登录账号
+根据反馈，在正确设置系统时间和日期后，问题消失。
+或等待半小时后重试。
 
 ### switch 相册打开 wiliwili 大气层报错 2168-****
 建议使用FAT32内存卡重做系统，或重新拷贝 wiliwili.nro 。  
