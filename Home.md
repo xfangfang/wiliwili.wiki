@@ -38,6 +38,7 @@
  - 【新增】PSV 支持弹幕智能防挡
  - 【新增】搜索页面高亮搜索关键字
  - 【新增】支持从聊天页面跳转到指定视频
+ - 【新增】若干自定义配置支持
  - 【修复】播放器通过快捷键快进快退后，不自动隐藏进度条
  - 【修复】字幕显示错乱
  - 【修复】部分系统不显示视频卡片角标
@@ -135,6 +136,7 @@ PSV 能够流畅硬解 360P，同时勉强播放720P，至于480P则效果最差
  - 自定义字体/按键图标/emoji
  - 自定义PC端快捷键
  - 自定义播放器配置
+ - 自定义播放器OSD隐藏时间
  - 自定义着色器
  - 自定义硬解
  - 自定义视频源格式
@@ -144,6 +146,7 @@ PSV 能够流畅硬解 360P，同时勉强播放720P，至于480P则效果最差
  - 自定义窗口最小尺寸
  - 自定义自动窗口置顶的触发范围
  - 自定义触摸滑动速度
+ - 自定义网络相关配置
  - 首页推荐屏蔽指定UP主
 
 在自定义诸多内容前，你需要知道如何打开应用的配置目录，入口在：设置 - 实用工具 - 打开配置目录  
@@ -195,6 +198,10 @@ contrast=0
 gamma=0
 hue=0
 ```
+
+## 自定义播放器 OSD 隐藏时间
+
+默认的播放器屏幕菜单自动隐藏时间是 5s，通过自定义选项 `player_osd_hide` 可自定义调整，单位毫秒。
 
 ## 自定义着色器
   观看低分辨率视频（尤其是老动画片）时，可以使用自定义着色器来提升画面观感。  
@@ -264,11 +271,39 @@ PSV默认限制：横屏清晰度 720P；竖屏清晰度：480P
 ## 自定义帧数限制
 > 不稳定功能，默认关闭
 
-三个可以写入配置文件的自定义选项：
+可以写入配置文件的自定义选项：
 1. `limited_fps`（无需手动修改，可以在设置菜单中修改）  
   设置为 0 时，最大刷新帧数受显示器帧数限制。（默认）  
-  设置为大于 0 的值，会在显示器刷新率的基础上限制最大刷新帧数到 `limited_fps`。  
-2. `deactivated_time` 与 `deactivated_fps`  
+  设置为大于 0 的值，会限制最大刷新帧数到 `limited_fps`。（Windows平台只支持小于 60 的值）  
+2. `swap_interval`（无需手动修改，可以在设置菜单中修改)  
+  在 `limited_fps` 为 0 时 生效，控制垂直同步效果，默认为 1，即软件帧数等于显示器刷新率，当值为 N 时表示 软件帧数等于 1/N 显示器刷新率。
+  并不是所有值在所有平台都支持，下面是一些测试结果：
+     > Test results:  
+     >  
+     > Platforms that always vsync (interval: 1):  
+     > iOS18/GLES3/SDL  
+     > PS4/GLES2/SDL  
+     >  
+     > Platforms that only support enable and disable vsync (interval: 0,1):  
+     > Android9/GLES2/SDL  
+     > macOS13.0+/GL3.2/GLFW (will fixed to 120fps with vsync enabled, https://github.com/glfw/glfw/pull/2277)  
+     > Windows11/GL3.2/GLFW  
+     > Linux Wayland/GL3.2/GLFW  
+     >  
+     > Platforms that not support disable vsync (interval: 1,2,3,4):  
+     > Windows11/D3D11/GLFW  
+     > Switch/DEKO3D  
+     >  
+     > Platforms that support arbitrary values (interval: 0,1,2,3,4):  
+     > PsVita/GXM  
+     > PsVita/GLES2/SDL  
+     > macOS13.0+/GL3.2/SDL  
+     > Linux X11/GL3.2/GLFW  
+     > Linux X11/GL3.2/SDL  
+     > Linux Wayland/GL3.2/SDL   
+     > Switch/GL4.3/GLFW  
+     > Switch/GL4.3/SDL  
+3. `deactivated_time` 与 `deactivated_fps`  
   在应用无操作 `deactivated_time` 毫秒后，限制最大刷新帧数到 `deactivated_fps`  
   `deactivated_time` 设置为 0 关闭这个功能（默认值），单位 ms  
   `deactivated_fps` 默认值 5 单位 fps  
@@ -326,6 +361,10 @@ dlna_name: "wiliwili"
 ```
 
 100 表示默认速度（Windows下默认为 150）
+
+## 自定义网络相关配置
+
+使用 `http_timeout`, `http_connection_timeout`, `http_dns_cache_timeout` 来控制网络请求的超时时间和dns缓存时间。
 
 ## 首页推荐屏蔽指定UP主
 
