@@ -32,13 +32,15 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
 #### 测试版更新内容
+ - 【修复】Linux Wayland 触摸抖动
+ - 【修复】PC 输入框多行文本不显示输入光标
  - 【新增】Windows 新版本自动推送到 WinGet
  - 【新增】PSV 全方位提升应用流畅度
  - 【新增】PSV 支持通过 CapUnlocker 调用系统保留 CPU
  - 【新增】PSV 支持弹幕智能防挡
  - 【新增】搜索页面高亮搜索关键字
  - 【新增】支持从聊天页面跳转到指定视频
- - 【新增】若干自定义配置支持
+ - 【新增】若干自定义配置支持 (见 Wiki)
  - 【修复】播放器通过快捷键快进快退后，不自动隐藏进度条
  - 【修复】字幕显示错乱
  - 【修复】部分系统不显示视频卡片角标
