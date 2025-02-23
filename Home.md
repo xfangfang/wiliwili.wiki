@@ -19,7 +19,7 @@
    - macOS 10.11-10.14 请下载带有 10.11 后缀的版本  
    - windows 用户请先尝试不带 OldGPU 后缀的默认版，如遇问题再使用OldGPU版本：[#414](https://github.com/xfangfang/wiliwili/discussions/414)  
  - Xbox  
-   请前往：[wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc) [#468](https://github.com/xfangfang/wiliwili/issues/468)  
+   请前往：[wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc) 和 [#468](https://github.com/xfangfang/wiliwili/issues/468)  
  - Steam Deck  
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
  - 树莓派  
