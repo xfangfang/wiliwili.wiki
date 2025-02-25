@@ -505,6 +505,9 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 作者只会针对最新的系统固件 + 最新的大气层来测试。  
 其他组合（系统版本11之后）大概率也可以正常运行，但是如果出现问题请不要反馈，优先选择更新到最新的大气层和系统。
 
+### 播放视频会在本地留下缓存吗？
+不会，除了前文中提及的配置文件，wiliwili不会向你的硬盘写入任何其他内容。
+
 ### 如何直接从游戏主机更新软件
 ##### switch
 推荐下载 [HB APP Store](https://github.com/fortheusers/hb-appstore) 自制应用商店： [appstore/wiliwili](https://apps.fortheusers.org/switch/wiliwili)。
