@@ -191,7 +191,7 @@ hue=0
 
 ## 自定义着色器
   观看低分辨率视频（尤其是老动画片）时，可以使用自定义着色器来提升画面观感。  
-  switch 的 deko3d 版本、PS4 均不支持自定义着色器。
+  switch 的 deko3d 版本、PSV、PS4 均不支持自定义着色器。
 
   这是作者正在使用的 shader 配置（按照压缩包内说明使用即可）：[wiliwili_shader.zip](https://github.com/xfangfang/wiliwili/releases/download/v0.1.0/wiliwili_shader.zip)
 
@@ -205,12 +205,17 @@ hue=0
     {
       "name": "SSimSuperRes (这里写自定义的配置名称)",
       "settings": [
-        ["video-rotate", "270"],
-        ["profile", "你可以在settings下指定 mpv 的各种参数"],
+        ["video-rotate", "270"]
       ],
       "shaders": [
         "SSimSuperRes.glsl （这里写入 shaders 目录下的文件名，可以同时指定多个）",
         "Another.glsl"
+      ]
+    },
+    {
+      "name": "跟随视频帧数 (你可以任意组合 settings 和 shaders)",
+      "settings": [
+        ["set", "video-timing-offset", "0.05"]
       ]
     }
   ]
