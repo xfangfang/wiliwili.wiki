@@ -419,11 +419,12 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DMPV_BUNDLE_DLL=ON` 默认关，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
 5. 图形 API
  - `-DUSE_GL3=ON` PC/SWITCH 编译默认选项 (OpenGL3.2+)
- - `-DUSE_GL2=ON` 适合老电脑 或 树莓派这种不支持 GL3+ 的设备
- - `-DUSE_GLES2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 GLES2)
- - `-DUSE_GLES3=ON` 可以搭配 ANGLE 支持其他图形API
+ - `-DUSE_GL2=ON` 适合树莓派或不支持 GL3+ 的 PC 设备
+ - `-DUSE_GLES2=ON` PS4 编译默认选项，或其他不支持桌面OpenGL的设备如 ARM Linux
+ - `-DUSE_GLES3=ON` ARM Linux 推荐使用，也可以搭配 ANGLE 支持其他图形API
  - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
- - `-DUSE_D3D11=ON` windows下获取更好的性能, Windows only
+ - `-DUSE_D3D11=ON` windows 独占选项，更好的性能表现（推荐）
+ - `-DUSE_GXM=ON` psv 独占选项，更好的性能表现（推荐）
 6. 窗口管理
  - `-DUSE_GLFW=ON` PC/SWITCH 编译默认选项
  - `-DUSE_SDL2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 SDL2)
