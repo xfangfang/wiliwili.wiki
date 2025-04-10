@@ -421,16 +421,16 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DMPV_NO_FB=ON` 默认关，禁用独立的Framebuffer，搭配 -DUSE_GL2=ON 时会强制开启此选项 (PSV 不推荐开启此选项)
  - `-DMPV_BUNDLE_DLL=ON` 默认关，将mpv动态依赖库打包进应用，请参考 workflow，Windows only
 5. 图形 API
- - `-DUSE_GL3=ON` PC/SWITCH 编译默认选项 (OpenGL3.2+)
+ - `-DUSE_GL3=ON` PC/SWITCH 编译默认选项 (OpenGL3.2+，PC端适配到新平台推荐优先使用这个)
  - `-DUSE_GL2=ON` 适合树莓派或不支持 GL3+ 的 PC 设备
- - `-DUSE_GLES2=ON` PS4 编译默认选项，或其他不支持桌面OpenGL的设备如 ARM Linux
- - `-DUSE_GLES3=ON` ARM Linux 推荐使用，也可以搭配 ANGLE 支持其他图形API
+ - `-DUSE_GLES2=ON` PS4 编译默认选项；适合不支持桌面 OpenGL 的设备如 ARM Linux
+ - `-DUSE_GLES3=ON` 推荐不支持桌面 OpenGL 的设备如 ARM Linux 优先尝试此选项，比 GLES2 性能更好；也可以搭配 ANGLE 支持其他图形API（可能需要修改部分代码）
  - `-DUSE_DEKO3D=ON` switch 独占选项，性能更好但暂时还不稳定
  - `-DUSE_D3D11=ON` windows 独占选项，更好的性能表现（推荐）
  - `-DUSE_GXM=ON` psv 独占选项，更好的性能表现（推荐）
 6. 窗口管理
  - `-DUSE_GLFW=ON` PC/SWITCH 编译默认选项
- - `-DUSE_SDL2=ON` PSV/PS4 编译默认选项 (这两个平台目前也只支持 SDL2)
+ - `-DUSE_SDL2=ON` PS4 编译默认选项 （有更好的手柄兼容性，如果PC端出现部分手柄无法识别，可以尝试用SDL，但是可能启动速度略慢于 GLFW）
 7. 资源文件相关
  - `-DUSE_LIBROMFS=ON` 默认关，将应用资源文件打包进可执行文件 （可以将应用打包为单一可执行文件）
  - `-DLIBROMFS_PREBUILT_GENERATOR=libromfs-generator` 在开启 LIBROMFS 时，交叉编译需要手动指定 generator，如何构建 generator 请参考 `library/borealis/build_libromfs_generator.sh`
@@ -439,7 +439,7 @@ wiliwili 使用 cmake 控制编译流程：
  - `-DUSE_BOOST_FILESYSTEM=ON` 默认关，使用 boost 而不是 std 的 filesystem （适配不支持 std filesystem 的老系统）
  - `-DWIN32_TERMINAL=OFF` 默认开，Windows 独占，在应用执行时会额外弹出 shell 窗口显示log
  - `-DINSTALL=ON` 默认关，Linux 独占，将应用安装到系统路径 （你可以通过 -DCMAKE_INSTALL_PREFIX="/some-path" 来指定具体的安装目录）
- - `-DDEBUG_SANITIZER=ON` 默认关，开发时推荐开启，在执行时检测内存或指针等相关的问题
+ - `-DDEBUG_SANITIZER=ON` 默认关，开发时推荐开启，搭配 -DCMAKE_BUILD_TYPE=Debug 使用，在执行时检测内存或指针等相关的问题
 
 ### PS4/PSV 开发最佳实践
 
