@@ -472,6 +472,37 @@ Linux开发的额外信息：[#89](https://github.com/xfangfang/wiliwili/discuss
 
 macOS 打包指南，请参考：[#151](https://github.com/xfangfang/wiliwili/discussions/151)
 
+### Github Actions
+
+有些时候，用户的需求和wiliwili的已有设计不同，在wiliwili没有增加更多的选项以满足大家的需求前，可以手动修改代码来临时解决。本节说明如何利用 Github Actions 让用户无需配置环境，只需要在网页上点击即可构建 wiliwili。
+
+1. fork 本项目  
+点击网页上方的 fork 按钮即可在你的帐号下创建 wiliwili 当前最新源码的副本。
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0f4fa626-584e-4b4c-93af-e66266767321" />
+
+
+2. 开启项目的 Github Actions  
+进入你 fork 的项目，点击Settings进入设置页面，在设置页面下开启项目的 Github Actions权限。
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/0960ff20-ffa5-4797-b769-f9ffe932768b" />
+
+
+3. 修改项目代码  
+打开对应的文件，你就可以直接在github的网页里修改代码啦，保存代码后，Github Actions就会自动构建
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/7f5c1213-47f3-4a28-9249-f5bfa128b062" />
+
+
+> 部分代码不方便修改，比如 wiliwili 引用的第三方库代码（在library目录下）  
+> 一个简单的方法是修改构建脚本，通过sed等命令快捷修改库代码，请参考：[网友的快捷键修改示例](https://github.com/Pastechn/wiliwili_win/blob/6af9a0369606018980b204325584ffae6545f324/.github/workflows/build.yaml#L115-L120)
+
+4. 检查构建结果  
+你可以在 fork 的项目里找到 Actions，点击后就能看到修改后自动构建的结果
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/7f73fe49-f977-417f-bbf3-86158d779d87" />
+
+
+
 # 5. 常见问题
 
 ### 什么游戏主机支持安装wiliwili
