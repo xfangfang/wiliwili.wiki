@@ -163,27 +163,27 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 
 ## 自定义PC端快捷键
 （测试版可用）
-| 配置项。                   | 默认快捷键   | 描述             |
-| ------------------------ | ---------- | --------------- |
-| shortcut\_refresh        | ctrl-r     | 刷新列表、显示列表(如显示详细直播分区)    |
-| shortcut\_search         | ctrl-f     | 首页搜索                            |
-| shortcut\_last           | pgup       | 上一个页                            |
-| shortcut\_next           | pgdn       | 下一个页                            |
-| shortcut\_last\_sub      | shift-pgup | 上一页（二级页面，如热门页面下的子页面切换）|
-| shortcut\_next\_sub      | shift-pgdn | 下一页（同上）                       |
-| shortcut\_volume\_up     | 0          | 音量增加                            |
-| shortcut\_volume\_down   | 9          | 音量降低                            |
-| shortcut\_video\_profile | f1         | 显示视频详情（仅全屏播放时有效）         |
-| shortcut\_video\_quality | f2         | 显示视频清晰度菜单                    |
-| shortcut\_video\_speed   | f3         | 显示视频倍速菜单                      |
-| shortcut\_playlist       | f4         | 打开播放列表                         |
-| shortcut\_setting        | f5         | 打开视频设置                         |
-| shortcut\_forward        | ]          | 快进                               |
-| shortcut\_rewind         | \[         | 快退                               |
-| shortcut\_danmaku        | d          | 开关弹幕                            |
-| shortcut\_video\_osd     | o          | 开关 OSD                           |
-| shortcut\_video\_speedup | p          | 配速播放                            |
-| shortcut\_video\_pause   | space      | 暂停/播放                           |
+| 配置项                    | 默认快捷键        | 描述                              |
+| ------------------------ | -------------- | --------------------------------- |
+| shortcut\_refresh        | ctrl-r         | 刷新列表、显示列表(如显示详细直播分区)    |
+| shortcut\_search         | ctrl-f         | 首页搜索                            |
+| shortcut\_last           | pgup(PageUp)   | 上一页                             |
+| shortcut\_next           | pgdn(PageDown) | 下一页                             |
+| shortcut\_last\_sub      | shift-pgup     | 上一页（二级页面，如热门页面下的子页面切换）|
+| shortcut\_next\_sub      | shift-pgdn     | 下一页（同上）                       |
+| shortcut\_volume\_up     | 0              | 音量增加                            |
+| shortcut\_volume\_down   | 9              | 音量降低                            |
+| shortcut\_video\_profile | f1             | 显示视频详情（仅全屏播放时有效）         |
+| shortcut\_video\_quality | f2             | 显示视频清晰度菜单                    |
+| shortcut\_video\_speed   | f3             | 显示视频倍速菜单                      |
+| shortcut\_playlist       | f4             | 打开播放列表                         |
+| shortcut\_setting        | f5             | 打开视频设置                         |
+| shortcut\_forward        | ]              | 快进                               |
+| shortcut\_rewind         | \[             | 快退                               |
+| shortcut\_danmaku        | d              | 开关弹幕                            |
+| shortcut\_video\_osd     | o              | 开关 OSD                           |
+| shortcut\_video\_speedup | p              | 倍速播放                            |
+| shortcut\_video\_pause   | space          | 暂停/播放                           |
 
 快捷键配置示例：
 
@@ -195,10 +195,10 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 }
 ```
 
-支持的快捷键类型，快捷键由修饰键和具体的按键组成，其中修饰键在前（可以多个），按键在后（唯一）  
+快捷键由修饰键和按键组成，其中修饰键在前（可以多个），按键在后（唯一）  
 例: ctrl-shift-v, ctrl-alt-f1, f2, a, meta-1 ...  
-支持的修饰键: ctrl,alt,shift,meta  
-支持的按键: 0-9,a-z,f1-f12,pgup,pgdn,home,end,up,down,left,right,space,[,]  
+支持的修饰键: ctrl, alt, shift, meta  
+支持的按键: 0-9, a-z, f1-f12, pgup, pgdn, home, end, up, down, left, right, space, [, ]  
 
 > meta 键在 Windows下为 win键，在macOS下为Command键，在linux下为 super 键。
 
