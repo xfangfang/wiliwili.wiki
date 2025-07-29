@@ -47,7 +47,6 @@
 
 ## 快捷键
 可以在应用设置中开启底部提示栏，对大部分快捷键都会有提示。  
-PC 端按键映射：[#47](https://github.com/xfangfang/wiliwili/discussions/47)  
 
 ## 应用内未显示在下方提示栏中的快捷键
 
@@ -55,12 +54,7 @@ PC 端按键映射：[#47](https://github.com/xfangfang/wiliwili/discussions/47)
  
 注: RT + 方向键上下 可以快速调节音量 （实验功能，随时更改）
 
-PC 端额外的快捷键（注意在输入法开启的状态下，快捷键不可用）:
-- `F` 切换全屏/非全屏，大部分页面可用
-- `CTRL-V` 粘贴剪贴板内容到输入框
-- `空格` 播放/暂停，播放页可用
-- 播放器全屏时按 `F1` 显示详细信息
-- 播放页面按 `F2` 切换清晰度
+PC 端快捷键请参考后文 [#自定义PC端快捷键](https://github.com/xfangfang/wiliwili/wiki#自定义pc端快捷键)
 
 
 ## 应用设置功能解读
@@ -168,7 +162,47 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 请参考：[#38](https://github.com/xfangfang/wiliwili/discussions/38)
 
 ## 自定义PC端快捷键
-目前软件内并不支持自定义快捷键，未来也没有计划做这样的支持，不过你可以通过微调代码来快速完成（何尝不是一种自定义）
+（测试版可用）
+| 配置项。                   | 快捷键      | 描述             |
+| ------------------------ | ---------- | --------------- |
+| shortcut\_refresh        | ctrl-r     | 刷新列表、显示列表(如显示详细直播分区)    |
+| shortcut\_search         | ctrl-f     | 首页搜索                            |
+| shortcut\_last           | pgup       | 上一个页                            |
+| shortcut\_next           | pgdn       | 下一个页                            |
+| shortcut\_last\_sub      | shift-pgup | 上一页（二级页面，如热门页面下的子页面切换）|
+| shortcut\_next\_sub      | shift-pgdn | 下一页（同上）                       |
+| shortcut\_volume\_up     | 0          | 音量增加                            |
+| shortcut\_volume\_down   | 9          | 音量降低                            |
+| shortcut\_video\_profile | f1         | 显示视频详情（仅全屏播放时有效）         |
+| shortcut\_video\_quality | f2         | 显示视频清晰度菜单                    |
+| shortcut\_video\_speed   | f3         | 显示视频倍速菜单                      |
+| shortcut\_playlist       | f4         | 打开播放列表                         |
+| shortcut\_setting        | f5         | 打开视频设置                         |
+| shortcut\_forward        | ]          | 快进                               |
+| shortcut\_rewind         | \[         | 快退                               |
+| shortcut\_danmaku        | d          | 开关弹幕                            |
+| shortcut\_video\_osd     | o          | 开关 OSD                           |
+| shortcut\_video\_speedup | p          | 配速播放                            |
+| shortcut\_video\_pause   | space      | 暂停/播放                           |
+
+快捷键配置示例：
+
+```json
+{
+    "setting": {
+        "shortcut_danmaku": "shift-d"
+    }
+}
+```
+
+支持的快捷键类型，快捷键由修饰键和具体的按键组成，其中修饰键在前（可以多个），按键在后（唯一）  
+例: ctrl-shift-v, ctrl-alt-f1, f2, a, meta-1 ...  
+支持的修饰键: ctrl,alt,shift,meta  
+支持的按键: 0-9,a-z,f1-f12,pgup,pgdn,home,end,up,down,left,right,space,[,]  
+
+> meta 键在 Windows下为 win键，在macOS下为Command键，在linux下为 super 键。
+
+暂不支持设置方向键与确定(Return,Enter)、取消(Esc)，未来也没有计划做这样的支持，不过你可以通过微调代码来快速完成（何尝不是一种自定义）
 请参考：https://github.com/xfangfang/wiliwili/issues/119
 参考：[网友修改方案](https://github.com/Pastechn/wiliwili_win/blob/6af9a0369606018980b204325584ffae6545f324/.github/workflows/build.yaml#L115-L120)
 
