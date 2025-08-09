@@ -168,7 +168,7 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 | shortcut\_next\_sub      | shift-pgdn     | 下一页（同上）                       |
 | shortcut\_volume\_up     | 0              | 音量增加                            |
 | shortcut\_volume\_down   | 9              | 音量降低                            |
-| shortcut\_video\_profile | f1             | 显示视频详情（仅全屏播放时有效）         |
+| shortcut\_video\_profile | f1             | 显示视频详情                         |
 | shortcut\_video\_quality | f2             | 显示视频清晰度菜单                    |
 | shortcut\_video\_speed   | f3             | 显示视频倍速菜单                      |
 | shortcut\_playlist       | f4             | 打开播放列表                         |
