@@ -197,7 +197,7 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 
 > meta 键在 Windows下为 win键，在macOS下为Command键，在linux下为 super 键。
 
-暂不支持修改全屏快捷键：Windows/Linux 下 F11，macOS 下 ctrl-cmd-f
+暂不支持修改全屏快捷键：Windows/Linux 下 F11，macOS 下 ctrl-cmd-f  
 暂不支持修改方向键与确定(Return,Enter)、取消(Esc)，未来也没有计划做这样的支持，不过你可以通过微调代码来快速完成（何尝不是一种自定义）
 请参考：https://github.com/xfangfang/wiliwili/issues/119
 参考：[网友修改方案](https://github.com/Pastechn/wiliwili_win/blob/6af9a0369606018980b204325584ffae6545f324/.github/workflows/build.yaml#L115-L120)
