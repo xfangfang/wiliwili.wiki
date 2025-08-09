@@ -32,7 +32,7 @@
    也可以直接从这里下载（不保证一直可用）：[nightly.link](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev)
 
 #### 测试版更新内容
- - 暂无
+ - 添加被误移除的“全屏”选项
 
 # 2. 使用指南
 
