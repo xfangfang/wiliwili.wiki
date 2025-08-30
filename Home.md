@@ -23,7 +23,7 @@
  - Steam Deck  
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
  - Trimui Smart Pro  
-   请前往：[dragonflylee/trimui-port](https://github.com/dragonflylee/trimui-port)  
+   请前往：[dragonflylee/trimui-port](https://github.com/dragonflylee/trimui-port) 和 [#548](https://github.com/xfangfang/wiliwili/discussions/548)  
  - 树莓派  
    请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
  - 从包管理器安装  
