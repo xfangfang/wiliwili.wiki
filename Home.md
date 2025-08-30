@@ -22,6 +22,8 @@
    请前往：[wiliwili-uwp-poc](https://github.com/ikas-mc/wiliwili-uwp-poc) 和 [#468](https://github.com/xfangfang/wiliwili/issues/468)  
  - Steam Deck  
    请参考：[#41](https://github.com/xfangfang/wiliwili/discussions/41)  
+ - Trimui Smart Pro
+   请前往：[dragonflylee/trimui-port](https://github.com/dragonflylee/trimui-port)  
  - 树莓派  
    请参考：[#78](https://github.com/xfangfang/wiliwili/issues/78#issuecomment-1416719288)  
  - 从包管理器安装  
