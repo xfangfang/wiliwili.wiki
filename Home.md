@@ -178,7 +178,7 @@ wiliwili 使用 xml 来布局界面，如果你对当前的界面布局不满意
 | shortcut\_forward        | ]              | 快进                               |
 | shortcut\_rewind         | \[             | 快退                               |
 | shortcut\_danmaku        | d              | 开关弹幕                            |
-| shortcut\_video\_osd     | o              | 开关 OSD(测试版可用)                 |
+| shortcut\_video\_osd     | o              | 开关 OSD.                          |
 | shortcut\_video\_speedup | p              | 倍速播放                            |
 | shortcut\_video\_pause   | space          | 暂停/播放                           |
 
