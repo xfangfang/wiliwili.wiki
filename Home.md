@@ -611,6 +611,10 @@ exFAT 也可以正常使用，但是因为系统原因，可能会出现随机�
 ### 我的switch被ban了，可以使用wiliwili吗？
 可以，ban机不能访问任天堂的网络服务，但还可以正常使用互联网。
 
+### switch 从桌面打开应用，一直提示稍等一下
+解决办法1. 下载 Linkalho 解绑主账号或重新绑定主账号：https://www.tekqart.com/forum.php?mod=viewthread&tid=439439
+解决办法2. 打开飞行模式进入应用，进入后关闭飞行模式
+
 ### 打开应用显示 Network Error
 - 检查系统时间，错误的系统时间（包括日期）会导致应用无法正常联网
 - swtich 用户需要检查 DNS 和 IP 设置，保持默认设置，不要使用90 DNS等专为屏蔽设计的DNS服务器
