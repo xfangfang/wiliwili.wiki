@@ -131,6 +131,7 @@ wiliwili 已经针对不同平台进行了优化，不同平台下的默认设�
  - 自定义自动窗口置顶的触发范围
  - 自定义触摸滑动速度
  - 自定义网络相关配置
+ - 自定义应用主题色
  - 首页推荐屏蔽指定UP主
 
 在自定义诸多内容前，你需要知道如何打开应用的配置目录，入口在：设置 - 实用工具 - 打开配置目录  
@@ -395,6 +396,19 @@ dlna_name: "wiliwili"
 ## 自定义网络相关配置
 
 使用 `http_timeout`, `http_connection_timeout`, `http_dns_cache_timeout` 来控制网络请求的超时时间和dns缓存时间。
+
+## 自定义应用主题色
+
+使用 `custom_theme_color ` 设置应用主题色
+
+例如：
+```json
+{
+    "settings": {
+        "custom_theme_color": "#64965e"
+    }
+}
+```
 
 ## 首页推荐屏蔽指定UP主
 
