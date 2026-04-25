@@ -669,6 +669,10 @@ echo -e "[Default Applications]\ninode/directory=org.kde.dolphin.desktop" >> /et
 Default application for “inode/directory”: org.kde.dolphin.desktop
 ```
 
+### Windows 下帧数不受限制狂飙
+
+请参考：https://github.com/xfangfang/wiliwili/issues/579
+
 ### 如何反馈问题
 推荐到 [issues](https://github.com/xfangfang/wiliwili/issues) 详细反馈
 
